@@ -4,9 +4,83 @@ A Firefox/Zen extension. Type what to hide on the current site in plain English.
 
 ## Providers
 
-Pick one in setup, each with its own key and model: Anthropic Claude, OpenAI, Google Gemini, or Ollama (local, no key). Use **Load models** to list what your account offers, and **Test** to check the connection.
+Pick one in setup: **Claude** (Anthropic), **OpenAI**, **Gemini** (Google), or
+**Ollama** (a model running on your own computer, free, nothing leaves your
+device). Each provider keeps its own key and model, so you can switch without
+pasting the key again. In settings, **Load models** lists what your account
+offers, and **Test** checks the connection.
 
-Ollama setup: start it with `OLLAMA_ORIGINS="moz-extension://*" ollama serve` so it accepts requests from the extension.
+## Getting an API key
+
+AI Zap uses your own key, which is billed by the provider (usually a fraction
+of a cent per zap, and cached repeats are free). **Chat subscriptions don't
+include API access:** Claude Pro, ChatGPT Plus and Google AI Pro are billed
+separately from the API, so you need a key from the developer site below even
+if you pay for one of those.
+
+| Provider | Where to get a key | Cost | Suggested model |
+|---|---|---|---|
+| Gemini (Google) | [aistudio.google.com/apikey](https://aistudio.google.com/apikey): sign in with a Google account, then **Create API key** | Free tier, no card needed | `gemini-3.5-flash-lite` |
+| Claude (Anthropic) | [platform.claude.com](https://platform.claude.com/): sign in, add credit under **Billing**, then **API Keys → Create Key** | Pay as you go | `claude-haiku-5-5` |
+| OpenAI | [platform.openai.com/api-keys](https://platform.openai.com/api-keys): sign in, add credit under **Billing**, then **Create new secret key** | Pay as you go | `gpt-5-mini` |
+| Ollama | No key needed | Free | see below |
+
+Then open AI Zap's settings (in Zen or Firefox: `about:addons` → AI Zap → ⋯ →
+Preferences), pick the provider, paste the key, and click **Test**.
+
+Good to know:
+- **Gemini free tier:** Google may use what you send on the free tier (the
+  page outline and your request) to improve its products. Paid keys don't.
+  See [PRIVACY.md](PRIVACY.md).
+- Your key is stored only in your browser (`browser.storage.local`), not
+  encrypted. Don't use AI Zap on a shared computer profile.
+- Model names change often. If a model stops working, click **Load models**
+  and pick a current one. Small, fast models work well for this.
+
+## Using a local model (Ollama)
+
+With Ollama the model runs on your computer: no key, no cost, and the page
+outline never leaves your device. It's much slower than the cloud: in a quick
+check on an Apple Silicon Mac, `qwen2.5:7b` took about 18 s for a small page,
+and big pages take longer, versus about 2 s with Gemini. It also needs a few GB
+of disk space and memory. The real-site results below used Gemini, not a local
+model.
+
+1. **Install Ollama** from [ollama.com/download](https://ollama.com/download),
+   or on a Mac with Homebrew:
+   ```bash
+   brew install ollama
+   ```
+2. **Download a model.** `qwen2.5:7b` (about 4.7 GB, wants 8 GB or more of
+   RAM) is the default. Very small models such as 1B ones often return wrong
+   selectors.
+   ```bash
+   ollama pull qwen2.5:7b
+   ```
+3. **Let the extension talk to Ollama.** By default Ollama refuses requests
+   from browser extensions. Start it with:
+   ```bash
+   OLLAMA_ORIGINS="moz-extension://*" ollama serve
+   ```
+   Keep that terminal open while you use AI Zap.
+
+   If you use the Ollama **Mac app** instead, quit it, run the command
+   below, then open the app again. This lasts until you restart the Mac, so
+   run it again after a restart:
+   ```bash
+   launchctl setenv OLLAMA_ORIGINS "moz-extension://*"
+   ```
+   On Windows, set a user environment variable `OLLAMA_ORIGINS` to
+   `moz-extension://*` and restart Ollama. On Linux with systemd, add
+   `Environment="OLLAMA_ORIGINS=moz-extension://*"` to the service with
+   `systemctl edit ollama`, then restart it.
+4. **In AI Zap settings:** pick **Ollama**, leave the URL as
+   `http://localhost:11434`, click **Load models**, pick your model, and click
+   **Test**. It should say "Connected".
+
+If Test says "Could not reach Ollama", Ollama isn't running or step 3 wasn't
+applied. To stop Ollama using memory when you're done, run
+`ollama stop qwen2.5:7b`, and `ollama rm qwen2.5:7b` deletes the model.
 
 ## Tested on real sites
 
