@@ -1,0 +1,184 @@
+body.mediawiki.ltr.sitedir-ltr
+ div#mw-aria-live-region.mw-aria-live-region
+ a.mw-jump-link "Jump to content"
+ div.vector-header-container
+  header.vector-header.mw-header.no-font-mode-scale
+   div.vector-header-start
+    nav.vector-main-menu-landmark[aria-label="Site"]
+     div#vector-main-menu-dropdown.vector-dropdown.vector-main-menu-dropdown.vector-button-flush-left
+      input#vector-main-menu-dropdown-checkbox.vector-dropdown-checkbox[role="button"][aria-label="Main menu"]
+    a.mw-logo
+     span.mw-logo-container.skin-invert
+      img.mw-logo-wordmark
+      img.mw-logo-tagline
+   div.vector-header-end
+    div#p-search.vector-search-box-vue.vector-search-box-collapses.vector-search-box-show-thumbnail[role="search"]
+     a.cdx-button.cdx-button--fake-button.cdx-button--fake-button--enabled
+      span.vector-icon.mw-ui-icon-search.mw-ui-icon-wikimedia-search
+      span "Search"
+    nav.vector-user-links.vector-user-links-wide[aria-label="Personal tools"]
+     div.vector-user-links-main
+      nav.vector-appearance-landmark[aria-label="Appearance"]
+       div#vector-appearance-dropdown.vector-dropdown
+        input#vector-appearance-dropdown-checkbox.vector-dropdown-checkbox[role="button"][aria-label="Appearance"]
+      div#p-vector-user-menu-overflow.vector-menu.mw-portlet
+       div.vector-menu-content
+        ul.vector-menu-content-list
+         li#pt-sitesupport-2.mw-list-item.vector-menu-item--collapsible …
+         li#pt-createaccount-2.mw-list-item.vector-menu-item--collapsible …
+         li#pt-login-2.mw-list-item.vector-menu-item--collapsible …
+ div.mw-page-container
+  div.mw-page-container-inner
+   div.vector-sitenotice-container
+    div#siteNotice
+     div#centralNotice
+      div.cnotice
+       a.cnotice-full-banner-click.external.text
+        div#cnotice-main
+         div.cnotice-logo-container …
+         div.cnotice-message-container …
+       div#cnotice-toggle-box
+        a
+         div#cnotice-toggle-icon
+   div.vector-column-start
+    div.vector-main-menu-container
+     div#mw-navigation
+   div.mw-content-container
+    main#content.mw-body
+     header.mw-body-header.vector-page-titlebar.no-font-mode-scale
+      nav.vector-toc-landmark[aria-label="Contents"]
+       div#vector-page-titlebar-toc.vector-dropdown.vector-page-titlebar-toc.vector-button-flush-left
+        input#vector-page-titlebar-toc-checkbox.vector-dropdown-checkbox[role="button"][aria-label="Toggle the table of contents"]
+      h1#firstHeading.firstHeading.mw-first-heading
+       span.mw-page-title-main "Web browser"
+      div#p-lang-btn.vector-dropdown.mw-portlet.mw-portlet-lang
+       input#p-lang-btn-checkbox.vector-dropdown-checkbox.mw-interlanguage-selector[role="button"][aria-label="145 languages"]
+     div.vector-page-toolbar
+      div.vector-page-toolbar-container
+       div#left-navigation
+        nav[aria-label="Namespaces"]
+         div#p-associated-pages.vector-menu.vector-menu-tabs.mw-portlet …
+       div#right-navigation.vector-collapsible
+        nav[aria-label="Views"]
+         div#p-views.vector-menu.vector-menu-tabs.mw-portlet …
+        nav.vector-page-tools-landmark[aria-label="Page tools"]
+         div#vector-page-tools-dropdown.vector-dropdown.vector-page-tools-dropdown …
+     div.vector-column-end.no-font-mode-scale
+     div#bodyContent.vector-body.ve-init-mw-desktopArticleTarget-targetContainer
+      div.vector-body-before-content
+       div.mw-indicators
+        div#mw-indicator-pp-default.mw-indicator
+         div.mw-parser-output …
+       div#siteSub.noprint "From Wikipedia, the free encyclopedia"
+       div#contentSub
+        div#mw-content-subtitle
+      div#mw-content-text.mw-body-content
+       div.mw-content-ltr.mw-parser-output
+        section#mwAQ
+         figure#mwCw.mw-default-size.mw-halign-right …
+         p#mwEw "A , often abbreviated as , is an for acc" …
+         p#mwHA "Browsers are used on a range of devices," …
+        section#mwQA
+         div.mw-heading …
+         figure#mwQQ.mw-default-size …
+         p#mwSw "The purpose of a web browser is to fetch" …
+         p#mwfQ "Web pages usually contain to other pages" …
+         p#mwig "A web browser is not the same thing as a" …
+        section#mwmg
+         div.mw-heading …
+         div#mwnA.hatnote.navigation-not-searchable[role="note"] "Main article:" …
+         p#mwnQ "The first web browser, called , was crea" …
+         p#mwxQ "debuted in 1995, leading to a with Netsc" …
+         p#mw3Q "debuted its browser in 2008, which stead" …
+         p#mw9Q "Since the early 2000s, browsers have gre" …
+         p#mwAQU "Starting in the mid-2020s, browsers with" …
+        section#mwARU
+         div.mw-heading …
+         p#mwARY "The most popular browsers share many . T" …
+         figure.mw-halign-right …
+         p#mwATQ "Common (UI) features:" …
+         ul#mwATY …
+         p#mwAUk "While have similar UI features as versio" …
+         p#mwAVw "Access to some web content — particularl" …
+        section#mwAWU
+         div.mw-heading …
+         div#mwAWc.hatnote.navigation-not-searchable[role="note"] "See also:" …
+         p#mwAWg "has been the dominant browser worldwide " …
+         p#mwAYE "The other two browsers in the top four a" …
+         p#mwAZA "The following table details the top web "
+         table#mwAZE.wikitable.sortable.mw-collapsible …
+         section#mwAls …
+        section#mwAmY
+         div.mw-heading …
+         div#mwAmg.hatnote.navigation-not-searchable[role="note"] "Main article:" …
+         p#mwAmk "Web browsers are popular targets for , w" …
+         section#mwAnQ …
+        section#mwAqc
+         div.mw-heading …
+         ul#mwAqk.noprint.portalbox.portalborder[role="navigation"][aria-label="Portals"] …
+         ul#mwAqo …
+        section#mwArM
+         div.mw-heading …
+         div#mwArU …
+        section#mwBQc
+         div.mw-heading …
+         div#mwBQk.side-box.side-box-right.plainlinks …
+         ul#mwBQo …
+         div.navbox-styles
+         div.navbox[role="navigation"] …
+         div.navbox-styles
+         div#mwBRA.navbox[role="navigation"] …
+         div#mwBRE.navbox-styles
+         div#mwBRI.navbox.authority-control[role="navigation"] …
+      div#catlinks.catlinks
+       div#mw-normal-catlinks.mw-normal-catlinks ":"
+        a "Categories"
+        ul
+         li …
+         li …
+   div.mw-footer-container
+    footer#footer.mw-footer
+     ul#footer-info.mw-portlet.mw-portlet-footer-info
+      li#footer-info-lastmod "This page was last edited on 26 October "
+       span.anonymous-show "(UTC)"
+      li#footer-info-renderedwith "Page was rendered with ."
+       a.extiw "Parsoid"
+      li#footer-info-copyright "Text is available under the ; additional"
+       a.external.text "Creative Commons Attribution-ShareAlike "
+       a.external.text "Terms of Use"
+       a.external.text "Privacy Policy"
+       a.external.text "Wikimedia Foundation, Inc."
+     ul#footer-places.mw-portlet.mw-portlet-footer-places
+      li#footer-places-privacy
+       a "Privacy policy"
+      li#footer-places-about
+       a "About Wikipedia"
+      li#footer-places-disclaimers
+       a "Disclaimers"
+      li#footer-places-contact
+       a "Contact Wikipedia"
+      li#footer-places-legal-safety-contacts
+       a "Legal & safety contacts"
+      li#footer-places-wm-codeofconduct
+       a "Code of Conduct"
+      li#footer-places-developers
+       a "Developers"
+      li#footer-places-statslink
+       a "Statistics"
+      li#footer-places-cookiestatement
+       a "Cookie statement"
+      li#footer-places-mobileview
+       a.noprint.stopMobileRedirectToggle "Mobile view"
+     ul#footer-icons.mw-portlet.mw-portlet-footer-icons.noprint
+      li#footer-copyrightico
+       a.cdx-button.cdx-button--fake-button.cdx-button--size-large
+        picture
+         source
+         img
+      li#footer-poweredbyico
+       a.cdx-button.cdx-button--fake-button.cdx-button--size-large
+        picture
+         source
+         img
+ div#p-dock-bottom.mw-portlet.mw-portlet-dock-bottom.emptyPortlet
+ div.rt-overlay

@@ -1,0 +1,17 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1809,
+  "ok": true,
+  "rules": [
+    {
+      "selector": "nav.vector-toc-landmark",
+      "description": "Hide the table of contents"
+    },
+    {
+      "selector": "div.vector-column-end",
+      "description": "Hide the right side tools menu"
+    }
+  ],
+  "note": ""
+}

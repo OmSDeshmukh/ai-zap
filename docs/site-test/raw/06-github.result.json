@@ -1,0 +1,13 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1793,
+  "ok": true,
+  "rules": [
+    {
+      "selector": "div.prc-PageLayout-PaneWrapper-pHPop",
+      "description": "Hide the About sidebar on the right"
+    }
+  ],
+  "note": ""
+}

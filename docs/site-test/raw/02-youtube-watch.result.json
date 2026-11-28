@@ -1,0 +1,13 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1512,
+  "ok": true,
+  "rules": [
+    {
+      "selector": "ytd-watch-next-secondary-results-renderer",
+      "description": "Hide the recommended videos sidebar"
+    }
+  ],
+  "note": "The comments section is not present in the provided outline, but the recommended videos sidebar has been successfully targeted."
+}

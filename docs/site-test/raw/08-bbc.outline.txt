@@ -1,0 +1,326 @@
+body
+ div#edr_survey
+ div#__next
+  div.app
+   div.cPCHEF
+    a.leXfoz[role="link"][aria-label="Skip to content"] "Skip to content"
+   div.dlkHlu[data-testid="ad-unit"]
+   header#bbc-header.Header-styles__HeaderStyled-sc-36071384-0.lkxsBq
+    div.Header-styles__HeaderContentStyled-sc-36071384-1.cisUBm
+     div.Header-styles__HeaderMenuContainerStyled-sc-36071384-4.kuhblz.hide-when-no-script
+      button.Header-styles__HeaderMenuButtonStyled-sc-36071384-3.hUnMtK[role="button"][aria-label="Open menu"]
+     div.Header-styles__HeaderLogoContainerStyled-sc-36071384-5.hBrumE
+      div.Header-styles__HeaderLogoStyled-sc-36071384-2.ewqyHk
+       div[data-testid="anchor-inner-wrapper"]
+        a.hygVWX[data-testid="internal-link"]
+     div.Header-styles__HeaderButtonsContainerStyled-sc-36071384-6.cpbrKZ
+      div.AccountButtons-styles__AccountButtonsDesktopContainerStyled-sc-32916240-8.fqckTt
+       div[data-testid="anchor-inner-wrapper"]
+        a.hygVWX[data-testid="external-anchor"]
+         button.gCqUYN.bFiEsi[aria-label="Register"]
+          span.bLCQBA[data-testid="button-text"] "Register"
+       div[data-testid="anchor-inner-wrapper"]
+        a.hygVWX[data-testid="external-anchor"]
+         button.gCqUYN.jdLCIq[aria-label="Sign In"]
+          span.bLCQBA[data-testid="button-text"] "Sign In"
+   nav#main-navigation-container.gUOgcu[data-testid="level1-navigation-container"]
+    section.hZiVmC
+     nav.kidpOc
+      ul.bMdVsj
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Home"
+       li.eEBdls[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.guUEkx[data-testid="mainNavigationLink-active"] "News"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Sport"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Business"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Technology"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Health"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Culture"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Arts"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Travel"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Earth"
+       li.iCkEIX[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Audio"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Video"
+       li.bMXHds[data-testid="mainNavigationItemStyled"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf[data-testid="mainNavigationLink"] "Live"
+    nav.dmMDLd[data-testid="level2-navigation-container"]
+     nav.kEdqUO
+      ul.bMaFol
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "US & Canada"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "UK"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Africa"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Asia"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Australia"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Europe"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Latin America"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Middle East"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "In Pictures"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "BBC InDepth"
+       li.jXpPet
+        div[data-testid="anchor-inner-wrapper"]
+         a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "BBC Verify"
+   main#bbc-main
+    article.ciTEIc
+     div.dlkHlu[data-testid="ad-unit"]
+     div.fGaIeT[data-testid="nested-navigation-container"]
+      div.hfbdzq.iALked[data-testid="new-inner-nested-navigation-container"]
+       div.cBWgom
+        h1.hJHbvk[data-testid="news-logo-container"]
+     section.edUGjI[data-testid="ohio-section-outer-5"]
+      div.kMAHme[data-testid="ohio-section-5"]
+       div.foBQLA[data-testid="ohio-grid-5"]
+        div.jeApUG[data-testid="chester-card"]
+         div[data-testid="anchor-inner-wrapper"]
+          a.hygVWX[data-testid="internal-link"]
+           div.gdjbPO[data-testid="chester-article"] …
+        div.jeApUG[data-testid="chester-card"]
+         div[data-testid="anchor-inner-wrapper"]
+          a.hygVWX[data-testid="internal-link"]
+           div.gdjbPO[data-testid="chester-article"] …
+        div.jeApUG[data-testid="chester-card"]
+         div[data-testid="anchor-inner-wrapper"]
+          a.hygVWX[data-testid="internal-link"]
+           div.gdjbPO[data-testid="chester-article"] …
+        div.jeApUG[data-testid="chester-card"]
+         div[data-testid="anchor-inner-wrapper"]
+          a.hygVWX[data-testid="internal-link"]
+           div.gdjbPO[data-testid="chester-article"] …
+        div.jeApUG[data-testid="chester-card"]
+         div[data-testid="anchor-inner-wrapper"]
+          a.hygVWX[data-testid="internal-link"]
+           div.gdjbPO[data-testid="chester-article"] …
+     div.hbDHaI[data-testid="ad-unit"]
+      div#dotcom-mid_1.dotcom-ad.lazy[data-testid="dotcom-mid_1"]
+     section.NFunO[data-testid="illinois-section-outer-5"]
+      div.kMAHme[data-testid="illinois-section-5"]
+       div.cdzHai
+        div.aVCfS
+         hr.kTQFsZ[data-testid="illinois-line"]
+        div.fbMClN[data-testid="section-title-wrapper"]
+         h2.gfjmJE[data-testid="illinois-title"] "Most watched"
+       ol.dKNQpX[data-testid="illinois-grid-5"]
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+     div.hbDHaI[data-testid="ad-unit"]
+      div#dotcom-mid_2.dotcom-ad.lazy[data-testid="dotcom-mid_2"]
+     section.NFunO[data-testid="illinois-section-outer-10"]
+      div.kMAHme[data-testid="illinois-section-10"]
+       div.cdzHai
+        div.aVCfS
+         hr.kTQFsZ[data-testid="illinois-line"]
+        div.fbMClN[data-testid="section-title-wrapper"]
+         h2.gfjmJE[data-testid="illinois-title"] "Most read"
+       ol.dIxLii[data-testid="illinois-grid-10"]
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+        li
+         div.jeApUG[data-testid="cambridge-card"]
+          div[data-testid="anchor-inner-wrapper"]
+           a.hygVWX[data-testid="internal-link"] …
+     div.hbDHaI[data-testid="ad-unit"]
+      div#dotcom-mid_3.dotcom-ad.lazy[data-testid="dotcom-mid_3"]
+   hr.eCcNac[data-testid="main-footer-divider"]
+   footer#bbc-footer.gEbLfI[data-testid="main-footer"]
+    div.feOrLY
+     div[data-testid="anchor-inner-wrapper"]
+      a.hygVWX[data-testid="internal-link"]
+    section.crpOpn
+     nav[role="navigation"][aria-label="Footer navigation"]
+      ul.kMeWnH
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="external-anchor"] "Home"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "News"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Sport"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Business"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Technology"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Health"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Culture"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Arts"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Travel"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Earth"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Audio"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Video"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="internal-link"] "Live"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="external-anchor"] "Weather"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="external-anchor"] "BBC Shop"
+       li[data-testid="contentlink-li"]
+        div[data-testid="anchor-inner-wrapper"]
+         a.kqaecZ[data-testid="external-anchor"] "BritBox"
+    section.knnpYP
+     div.cvxMhQ
+      button.fuasZG "BBC in other languages"
+       div.gcEOSI
+    div.eOJsGb[data-testid="social-follow-us-container"]
+     div.ckEZCm "Follow BBC on:"
+     div.Itwpr[data-testid="social-follow-us-icon-buttons"]
+      button.idhcQn[aria-label="Follow BBC on x"]
+      button.idhcQn[aria-label="Follow BBC on facebook"]
+      button.idhcQn[aria-label="Follow BBC on instagram"]
+      button.idhcQn[aria-label="Follow BBC on tiktok"]
+      button.idhcQn[aria-label="Follow BBC on linkedin"]
+      button.idhcQn[aria-label="Follow BBC on youtube"]
+    section.bhvVdu
+     nav
+      ul.fwURqS
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Terms of Use"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "About the BBC"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Privacy Policy"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Cookies"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Do not share or sell my info"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Accessibility Help"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Contact the BBC"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Advertise with us"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "BBC.com Help & FAQs"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Content Index"
+       li.fauBtv
+        div[data-testid="anchor-inner-wrapper"]
+         a.iUVxwk[data-testid="external-anchor"] "Set Preferred Source"
+    div.RmPAY
+     p.fqhmpl "Copyright 2026 BBC. All rights reserved."
+      a.eGAhOs
+       b#read-about-our-approach-to-external-linking..fa-DACi "Read about our approach to external link"
+     p.fqhmpl

@@ -1,0 +1,13 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1838,
+  "ok": true,
+  "rules": [
+    {
+      "selector": "ytd-rich-section-renderer:has(ytd-rich-shelf-renderer)",
+      "description": "Hide the Shorts shelf section on the YouTube homepage"
+    }
+  ],
+  "note": ""
+}

@@ -1,0 +1,249 @@
+body.logged-out.env-production.page-responsive
+  div.logged-out.env-production.page-responsive
+    div#__primerPortalRoot__
+    div.position-relative.header-wrapper.js-header-wrapper
+      a.px-2.tmp-py-4.color-bg-accent-emphasis "Skip to content"
+      span.progress-pjax-loader.Progress.position-fixed
+        span.Progress-item.progress-pjax-loader-bar.left-0
+      react-partial.loaded ×2
+        div
+      react-partial.loaded
+        div
+          div
+            header.HeaderMktg.header-logged-out[role="banner"]
+              h2.visuallyHidden__TIbnmb "Navigation Menu"
+              div
+                div.topRow__-dqkhM
+                  div.LogoSlot__mHAmXE
+                    a[aria-label="Homepage"]
+                div
+                  div
+                    nav[aria-label="Global"]
+                      ul
+                        li
+                          div
+                            button.Button__wfsCbG "Products"
+                            div#_R_nd_.Dropdown__mIjZVL
+                              div.featuredFirst__wlyFSS
+                                ul
+                                  li
+                                    div
+                                      span#_R_5knd_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Platform"
+                                      ul.IconList__WlH-sM
+                                        li
+                                          a.Card__w-iBF7
+                                            span.Thumbnail__vqvSAN
+                                              img
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "GitHub"
+                                              span.Subtitle__DzvloX "Repository hosting, code review, and col"
+                                        li
+                                          a.Card__w-iBF7
+                                            span.Thumbnail__vqvSAN
+                                              img
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Copilot"
+                                              span.Subtitle__DzvloX "AI coding agent for tasks, projects, and"
+                                  li
+                                    div
+                                      span#_R_9knd_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Build & Ship"
+                                      ul.IconList__WlH-sM
+                                        li
+                                          a
+                                            span.Icon__xpGsPX
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Actions"
+                                              span.Subtitle__DzvloX "CI/CD and automation"
+                                        li
+                                          a
+                                            span.Icon__xpGsPX
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Code Quality"
+                                              span.Subtitle__DzvloX "Quality analysis, fixes, and enforcement"
+                                        li
+                                          a
+                                            span.Icon__xpGsPX
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Codespaces"
+                                              span.Subtitle__DzvloX "Cloud development environments"
+                                  li
+                                    div
+                                      span#_R_dknd_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Secure"
+                                      ul.IconList__WlH-sM
+                                        li
+                                          a
+                                            span.Icon__xpGsPX
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Code Security"
+                                              span.Subtitle__DzvloX "Vulnerability detection and remediation"
+                                        li
+                                          a
+                                            span.Icon__xpGsPX
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Secret Protection"
+                                              span.Subtitle__DzvloX "Secret scanning and leak prevention"
+                                div
+                                  a
+                                    span.Copy__CMyHbK
+                                      span
+                                        span.LinkText__Lw-n5M "All Features"
+                        li
+                          div
+                            button.Button__wfsCbG "Developers"
+                            div#_R_17d_.Dropdown__mIjZVL
+                              div
+                                ul
+                                  li
+                                    div
+                                      span#_R_5l7d_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Learn"
+                                      ul
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Documentation"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Training"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Certifications"
+                                  li
+                                    div
+                                      span#_R_9l7d_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Build"
+                                      ul
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Build with Copilot"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Customize Copilot"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Integrations"
+                                  li
+                                    div
+                                      span#_R_dl7d_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Explore"
+                                      ul
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Trending repos"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "GitHub Sponsors"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Developer articles"
+                                  li
+                                    div
+                                      span#_R_hl7d_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Changelog"
+                                      ul.IconList__WlH-sM
+                                        li
+                                          a.Card__w-iBF7
+                                            span.Thumbnail__vqvSAN
+                                              img
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Changelog"
+                                              span.Subtitle__DzvloX "Your source for the latest features, imp"
+                        li
+                          div
+                            button.Button__wfsCbG "Businesses"
+                            div#_R_1nd_.Dropdown__mIjZVL
+                              div
+                                ul
+                                  li
+                                    div
+                                      span#_R_5lnd_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "By Stage"
+                                      ul
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Enterprises"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Team"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Startups"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Nonprofits"
+                                  li
+                                    div
+                                      span#_R_9lnd_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "By Industry"
+                                      ul
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Healthcare"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Financial services"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Manufacturing"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Government"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "See all industries"
+                                  li
+                                    div
+                                      span#_R_dlnd_.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--monospace___QXHDQ.Primer_Brand__Text-module__Text--weight-medium___qJKf_ "Evaluate GitHub"
+                                      ul
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Why GitHub"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+                                                span.LinkText__Lw-n5M "Customer Stories"
+                                        li
+                                          a
+                                            span.Copy__CMyHbK
+                                              span
+…truncated

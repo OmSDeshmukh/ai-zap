@@ -49,7 +49,10 @@ privacy policy:
 
 - Anthropic (Claude): https://www.anthropic.com/legal/privacy
 - OpenAI: https://openai.com/policies/privacy-policy
-- Google (Gemini): https://policies.google.com/privacy
+- Google (Gemini): https://policies.google.com/privacy. **Note:** on the free
+  tier of the Gemini API, Google's terms say it may use what you send
+  (here, the page outline and your request) to improve its products. Paid
+  keys don't. See https://ai.google.dev/gemini-api/terms
 - Ollama: runs on your own computer, so no data leaves your device.
 
 The provider sends back CSS selectors, and AI Zap uses them to hide those

@@ -1,0 +1,8 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1782,
+  "ok": true,
+  "rules": [],
+  "note": "The provided page outline contains only the global marketing header and navigation, and does not include a repository view or an About sidebar on the right."
+}

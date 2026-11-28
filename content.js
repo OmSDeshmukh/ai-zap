@@ -40,12 +40,14 @@
     if (el.id && !isRandomClass(el.id)) s += "#" + el.id;
     const classes = Array.from(el.classList).filter((c) => !isRandomClass(c)).slice(0, 3);
     if (classes.length) s += "." + classes.join(".");
+    // Written as valid CSS attribute selectors on the same element, so a model can copy them.
+    const attr = (name, v) => '[' + name + '="' + String(v).replace(/["\\]/g, "\\$&") + '"]';
     const role = el.getAttribute("role");
-    if (role) s += " [role=" + role + "]";
+    if (role) s += attr("role", role);
     const aria = el.getAttribute("aria-label");
-    if (aria) s += " [aria-label=" + aria.slice(0, 40) + "]";
+    if (aria && aria.length <= 60) s += attr("aria-label", aria);
     const tid = el.getAttribute("data-testid");
-    if (tid) s += " [data-testid=" + tid + "]";
+    if (tid) s += attr("data-testid", tid);
     let own = "";
     for (const n of el.childNodes) if (n.nodeType === 3) own += n.nodeValue;
     own = own.replace(/\s+/g, " ").trim().slice(0, 40);
@@ -54,47 +56,66 @@
   }
 
   function visible(el) {
+    if (el.getAttribute("aria-hidden") === "true") return false;
     const r = el.getBoundingClientRect();
     if (r.width === 0 && r.height === 0) return false;
-    return getComputedStyle(el).display !== "none";
+    const cs = getComputedStyle(el);
+    return cs.display !== "none" && cs.visibility !== "hidden";
   }
 
-  // Returns array of {text, sig} lines for the subtree (already collapsed).
-  function walk(el, depth, out) {
-    if (depth > MAX_DEPTH) return;
-    const lines = [];
+  // A bare div/span with nothing to target: leave it out and lift its children up.
+  const WRAPPERS = new Set(["div", "span"]);
+
+  // Returns sibling items { lines: [{ d, t }], key }, with identical runs collapsed.
+  function walk(el, depth) {
+    if (depth > MAX_DEPTH) return [];
+    const items = [];
     for (const child of el.children) {
-      if (SKIP.has(child.tagName.toLowerCase())) continue;
-      if (child.id === STYLE_ID) continue;
-      if (!visible(child)) continue;
-      const sub = [];
-      walk(child, depth + 1, sub);
-      const head = "  ".repeat(depth) + describe(child);
-      lines.push({ head, sub, key: head + "\n" + sub.join("\n") });
+      const tag = child.tagName.toLowerCase();
+      if (SKIP.has(tag) || child.id === STYLE_ID || !visible(child)) continue;
+      const text = describe(child);
+      if (WRAPPERS.has(tag) && text === tag) { items.push(...walk(child, depth)); continue; }
+      const sub = walk(child, depth + 1);
+      const lines = [{ d: depth, t: text }];
+      for (const it of sub) lines.push(...it.lines);
+      items.push({ lines, key: lines.map((l) => l.d + l.t).join("\n") });
     }
-    // collapse runs of identical siblings
+    const out = [];
     let i = 0;
-    while (i < lines.length) {
+    while (i < items.length) {
       let j = i + 1;
-      while (j < lines.length && lines[j].key === lines[i].key) j++;
-      const n = j - i;
-      out.push(lines[i].head + (n > 1 ? " ×" + n : ""));
-      for (const l of lines[i].sub) out.push(l);
+      while (j < items.length && items[j].key === items[i].key) j++;
+      if (j - i > 1) {
+        const lines = items[i].lines.slice();
+        lines[0] = { d: lines[0].d, t: lines[0].t + " \u00d7" + (j - i) };
+        out.push({ lines, key: items[i].key + "x" + (j - i) });
+      } else out.push(items[i]);
       i = j;
     }
+    return out;
   }
 
+  const render = (lines) => lines.map((l) => " ".repeat(l.d) + l.t).join("\n");
+
   function buildOutline() {
-    const out = [];
     if (!document.body) return "";
-    out.push(describe(document.body));
-    walk(document.body, 1, out);
-    let text = "";
-    for (const line of out) {
-      if (text.length + line.length + 1 > MAX_CHARS) { text += "\n…truncated"; break; }
-      text += (text ? "\n" : "") + line;
+    const lines = [{ d: 0, t: describe(document.body) }];
+    for (const it of walk(document.body, 1)) lines.push(...it.lines);
+    let text = render(lines);
+    if (text.length <= MAX_CHARS) return text;
+    // Too big: drop the deepest levels first, so the whole page (sidebars, footer)
+    // stays in view. "…" marks an element whose children were left out.
+    const hasKids = lines.map((l, i) => i + 1 < lines.length && lines[i + 1].d > l.d);
+    for (let max = Math.max(...lines.map((l) => l.d)) - 1; max >= 2; max--) {
+      const kept = [];
+      lines.forEach((l, i) => {
+        if (l.d > max) return;
+        kept.push(l.d === max && hasKids[i] ? { d: l.d, t: l.t + " \u2026" } : l);
+      });
+      text = render(kept);
+      if (text.length <= MAX_CHARS) return text;
     }
-    return text;
+    return text.slice(0, MAX_CHARS) + "\n\u2026truncated";
   }
 
   function validate(selectors) {

@@ -1,0 +1,422 @@
+body
+  center
+    table#hnmain
+      tbody
+        tr
+          td
+            table
+              tbody
+                tr
+                  td
+                    a
+                      img
+                  td
+                    span.pagetop "| | | | | |"
+                      b.hnname
+                        a "Hacker News"
+                      a "new"
+                      a "past"
+                      a "comments"
+                      a "ask"
+                      a "show"
+                      a "jobs"
+                      a "submit"
+                  td
+                    span.pagetop
+                      a "login"
+        tr
+        tr#bigbox
+          td
+            table
+              tbody
+                tr#50674218.athing.submission
+                  td.title
+                    span.rank "1."
+                  td.votelinks
+                    center
+                      a#up_50674218
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Unkernel: Real Linux kernel, compiled to"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "unkernel.dev"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50674218.score "319 points"
+                      a "nreece"
+                      span.age
+                        a "7 hours ago"
+                      span#unv_50674218
+                      a "77 comments"
+                tr.spacer
+                tr#50632052.athing.submission
+                  td.title
+                    span.rank "2."
+                  td.votelinks
+                    center
+                      a#up_50632052
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Loom seamlessly combines weaving, knitti"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "cornell.edu"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50632052.score "124 points"
+                      a "PaulHoule"
+                      span.age
+                        a "5 hours ago"
+                      span#unv_50632052
+                      a "12 comments"
+                tr.spacer
+                tr#50672565.athing.submission
+                  td.title
+                    span.rank "3."
+                  td.votelinks
+                    center
+                      a#up_50672565
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Google's DeepCrossAttention achieves com"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "research.google"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50672565.score "404 points"
+                      a "ComputedCamp995"
+                      span.age
+                        a "11 hours ago"
+                      span#unv_50672565
+                      a "153 comments"
+                tr.spacer
+                tr#50657346.athing.submission
+                  td.title
+                    span.rank "4."
+                  td.votelinks
+                    center
+                      a#up_50657346
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "The Balatro Timeline"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "localthunk.com"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50657346.score "375 points"
+                      a "sheepscreek"
+                      span.age
+                        a "11 hours ago"
+                      span#unv_50657346
+                      a "90 comments"
+                tr.spacer
+                tr#50674452.athing.submission
+                  td.title
+                    span.rank "5."
+                  td.votelinks
+                    center
+                      a#up_50674452
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Knuth: Moratorium on Error Reports"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "stanford.edu"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50674452.score "100 points"
+                      a "ultraficial"
+                      span.age
+                        a "6 hours ago"
+                      span#unv_50674452
+                      a "52 comments"
+                tr.spacer
+                tr#50643158.athing.submission
+                  td.title
+                    span.rank "6."
+                  td.votelinks
+                    center
+                      a#up_50643158
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "GPT 6.2 Astra Solves a Historical Myster"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "generativehistory.substack.com"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50643158.score "449 points"
+                      a "dr_red_dog"
+                      span.age
+                        a "15 hours ago"
+                      span#unv_50643158
+                      a "282 comments"
+                tr.spacer
+                tr#50666724.athing.submission
+                  td.title
+                    span.rank "7."
+                  td.votelinks
+                    center
+                      a#up_50666724
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Paolo Soleri built a utopian eco-city in"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "worldofinteriors.com"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50666724.score "72 points"
+                      a "robtherobber"
+                      span.age
+                        a "6 hours ago"
+                      span#unv_50666724
+                      a "15 comments"
+                tr.spacer
+                tr#50668145.athing.submission
+                  td.title
+                    span.rank "8."
+                  td.votelinks
+                    center
+                      a#up_50668145
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Credit card skimming scripts using WebRT"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "infohawk.com"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50668145.score "530 points"
+                      a "scanr"
+                      span.age
+                        a "18 hours ago"
+                      span#unv_50668145
+                      a "274 comments"
+                tr.spacer
+                tr#50669765.athing.submission
+                  td.title
+                    span.rank "9."
+                  td.votelinks
+                    center
+                      a#up_50669765
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Convex skills send the user's app idea t"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "github.com/convex"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50669765.score "306 points"
+                      a "MickyTheMouse"
+                      span.age
+                        a "16 hours ago"
+                      span#unv_50669765
+                      a "98 comments"
+                tr.spacer
+                tr#50650253.athing.submission
+                  td.title
+                    span.rank "10."
+                  td.votelinks
+                    center
+                      a#up_50650253
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Sydney Fire Ant Infestation"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "abc.net.au"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50650253.score "59 points"
+                      a "altilunium"
+                      span.age
+                        a "7 hours ago"
+                      span#unv_50650253
+                      a "37 comments"
+                tr.spacer
+                tr#50644341.athing.submission
+                  td.title
+                    span.rank "11."
+                  td.votelinks
+                    center
+                      a#up_50644341
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "What Is the Metabolism-First Theory for "
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "quantamagazine.org"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50644341.score "23 points"
+                      a "ibobev"
+                      span.age
+                        a "4 hours ago"
+                      span#unv_50644341
+                      a "7 comments"
+                tr.spacer
+                tr#50662313.athing.submission
+                  td.title
+                    span.rank "12."
+                  td.votelinks
+                    center
+                      a#up_50662313
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Citroën Hydraulic System"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "citroenet.org.uk"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50662313.score "204 points"
+                      a "o4c"
+                      span.age
+                        a "15 hours ago"
+                      span#unv_50662313
+                      a "60 comments"
+                tr.spacer
+                tr#50672521.athing.submission
+                  td.title
+                    span.rank "13."
+                  td.votelinks
+                    center
+                      a#up_50672521
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Tabernetes: A Kubernetes cluster whose n"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "tabernet.es"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50672521.score "135 points"
+                      a "mmcclure"
+                      span.age
+                        a "11 hours ago"
+                      span#unv_50672521
+                      a "42 comments"
+                tr.spacer
+                tr#50642758.athing.submission
+                  td.title
+                    span.rank "14."
+                  td.votelinks
+                    center
+                      a#up_50642758
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "The Quantum Omelette Problem"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "quantumfrontiers.com"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50642758.score "5 points"
+                      a "wawayanda"
+                      span.age
+                        a "2 hours ago"
+                      span#unv_50642758
+                      a "discuss"
+                tr.spacer
+                tr#50667726.athing.submission
+                  td.title
+                    span.rank "15."
+                  td.votelinks
+                    center
+                      a#up_50667726
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "Show HN: bouncemarket – a live predictio"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "minhanhday.com"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50667726.score "376 points"
+                      a "mday404"
+                      span.age
+                        a "19 hours ago"
+                      span#unv_50667726
+                      a "127 comments"
+                tr.spacer
+                tr#50672008.athing.submission
+                  td.title
+                    span.rank "16."
+                  td.votelinks
+                    center
+                      a#up_50672008
+                        div.votearrow
+                  td.title
+                    span.titleline
+                      a "9/UX: a Macintosh-inspired desktop for 9"
+                      span.sitebit.comhead "()"
+                        a
+                          span.sitestr "progrium.github.io"
+                tr
+                  td
+                  td.subtext
+                    span.subline "by |"
+                      span#score_50672008.score "130 points"
+                      a "rbanffy"
+                      span.age
+                        a "12 hours ago"
+                      span#unv_50672008
+                      a "34 comments"
+                tr.spacer
+                tr#50631823.athing.submission
+                  td.title
+                    span.rank "17."
+                  td.votelinks
+                    center
+                      a#up_50631823
+…truncated

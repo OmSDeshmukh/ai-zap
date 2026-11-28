@@ -1,0 +1,17 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1896,
+  "ok": true,
+  "rules": [
+    {
+      "selector": "header#bbc-header",
+      "description": "Hide the top header containing the logo, menu button, and user account buttons"
+    },
+    {
+      "selector": "nav#main-navigation-container",
+      "description": "Hide the main site navigation menu and sub-navigation bars"
+    }
+  ],
+  "note": ""
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1472,
+  "ok": true,
+  "rules": [
+    {
+      "selector": ".vector-toc-landmark",
+      "description": "Hide the table of contents"
+    }
+  ],
+  "note": "The right side tools menu was not found in the provided page outline."
+}

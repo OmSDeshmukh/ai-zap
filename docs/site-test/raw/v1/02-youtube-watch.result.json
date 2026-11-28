@@ -1,0 +1,17 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 2284,
+  "ok": true,
+  "rules": [
+    {
+      "selector": "#secondary.style-scope.ytd-watch-flexy",
+      "description": "Hide the recommended videos sidebar"
+    },
+    {
+      "selector": "#comments.style-scope.ytd-watch-flexy",
+      "description": "Hide the comments section"
+    }
+  ],
+  "note": ""
+}

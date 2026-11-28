@@ -1,0 +1,202 @@
+body
+ ytd-app
+  div#content.style-scope.ytd-app
+   div#frosted-glass.with-chipbar.style-scope.ytd-app
+   div#masthead-container.style-scope.ytd-app
+    ytd-masthead#masthead.masthead-finish[role="banner"]
+     div#ticker.style-scope.ytd-masthead
+     div#interstitial.style-scope.ytd-masthead
+     div#container.style-scope.ytd-masthead
+      div#start.style-scope.ytd-masthead
+       yt-icon-button#guide-button.style-scope.ytd-masthead
+        button#button.style-scope.yt-icon-button[aria-label="Guide"]
+         yt-icon#guide-icon.style-scope.ytd-masthead
+          span.yt-icon-shape.style-scope.yt-icon
+        yt-interaction#interaction.circular.style-scope.yt-icon-button
+         div.stroke.style-scope.yt-interaction
+         div.fill.style-scope.yt-interaction
+       ytd-topbar-logo-renderer#logo.style-scope.ytd-masthead
+        a#logo.yt-simple-endpoint.style-scope.ytd-topbar-logo-renderer
+         div.style-scope.ytd-topbar-logo-renderer
+          ytd-logo.style-scope.ytd-topbar-logo-renderer
+           yt-icon#logo-icon.style-scope.ytd-logo …
+        span#country-code.style-scope.ytd-topbar-logo-renderer "IN"
+       div#skip-navigation.style-scope.ytd-masthead
+        ytd-button-renderer.style-scope.ytd-masthead
+         yt-button-shape
+          button.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextTonal.ytSpecButtonShapeNextMono[aria-label="Skip navigation"]
+           div.ytSpecButtonShapeNextButtonTextContent.ytSpecButtonShapeNextElevatedContent …
+      div#center.style-scope.ytd-masthead
+       yt-searchbox.ytSearchboxComponentHost.ytSearchboxComponentDesktop.ytd-masthead[role="search"]
+        div.ytSearchboxComponentInputWrapper
+         div.ytSearchboxComponentInputContainer
+          div.ytSearchboxComponentInputBox.ytSearchboxComponentInputBoxDark
+           form.ytSearchboxComponentSearchForm …
+          button.ytSearchboxComponentSearchButton.ytSearchboxComponentSearchButtonDark[aria-label="Search"]
+           span.ytIconWrapperHost …
+       div#voice-search-button.style-scope.ytd-masthead
+        ytd-button-renderer.style-scope.ytd-masthead
+         yt-button-shape
+          button.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextText.ytSpecButtonShapeNextMono[aria-label="Search with your voice"]
+      div#end.style-scope.ytd-masthead
+       div#buttons.style-scope.ytd-masthead
+        ytd-topbar-menu-button-renderer.style-scope.ytd-masthead.style-default
+         div#button.style-scope.ytd-topbar-menu-button-renderer
+          a.yt-simple-endpoint.style-scope.ytd-topbar-menu-button-renderer
+           yt-icon-button#button.style-scope.ytd-topbar-menu-button-renderer.style-default …
+        ytd-button-renderer.style-scope.ytd-masthead
+         yt-button-shape
+          a.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextOutline.ytSpecButtonShapeNextCallToAction[aria-label="Sign in"]
+           div.ytSpecButtonShapeNextButtonTextContent.ytSpecButtonShapeNextElevatedContent …
+   ytd-mini-guide-renderer.style-scope.ytd-app[role="navigation"]
+    div#items.style-scope.ytd-mini-guide-renderer
+     ytd-mini-guide-entry-renderer.style-scope.ytd-mini-guide-renderer
+      a#endpoint.yt-simple-endpoint.style-scope.ytd-mini-guide-entry-renderer[aria-label="Home"]
+       yt-icon#icon.guide-icon.style-scope.ytd-mini-guide-entry-renderer
+        span.yt-icon-shape.style-scope.yt-icon
+       span.title.style-scope.ytd-mini-guide-entry-renderer "Home"
+       yt-interaction.style-scope.ytd-mini-guide-entry-renderer
+        div.stroke.style-scope.yt-interaction
+        div.fill.style-scope.yt-interaction
+     ytd-mini-guide-entry-renderer.style-scope.ytd-mini-guide-renderer
+      a#endpoint.yt-simple-endpoint.style-scope.ytd-mini-guide-entry-renderer[aria-label="Shorts"]
+       yt-icon#icon.guide-icon.style-scope.ytd-mini-guide-entry-renderer
+        span.yt-icon-shape.style-scope.yt-icon
+       span.title.style-scope.ytd-mini-guide-entry-renderer "Shorts"
+       yt-interaction.style-scope.ytd-mini-guide-entry-renderer
+        div.stroke.style-scope.yt-interaction
+        div.fill.style-scope.yt-interaction
+     ytd-mini-guide-entry-renderer.style-scope.ytd-mini-guide-renderer
+      a#endpoint.yt-simple-endpoint.style-scope.ytd-mini-guide-entry-renderer[aria-label="Subscriptions"]
+       yt-icon#icon.guide-icon.style-scope.ytd-mini-guide-entry-renderer
+        span.yt-icon-shape.style-scope.yt-icon
+       span.title.style-scope.ytd-mini-guide-entry-renderer "Subscriptions"
+       yt-interaction.style-scope.ytd-mini-guide-entry-renderer
+        div.stroke.style-scope.yt-interaction
+        div.fill.style-scope.yt-interaction
+     ytd-mini-guide-entry-renderer.style-scope.ytd-mini-guide-renderer
+      a#endpoint.yt-simple-endpoint.style-scope.ytd-mini-guide-entry-renderer[aria-label="You"]
+       yt-icon#icon.guide-icon.style-scope.ytd-mini-guide-entry-renderer
+        span.yt-icon-shape.style-scope.yt-icon
+       span.title.style-scope.ytd-mini-guide-entry-renderer "You"
+       yt-interaction.style-scope.ytd-mini-guide-entry-renderer
+        div.stroke.style-scope.yt-interaction
+        div.fill.style-scope.yt-interaction
+   ytd-page-manager#page-manager.style-scope.ytd-app
+    ytd-browse.style-scope.ytd-page-manager[role="main"]
+     div#alert-banner.style-scope.ytd-browse
+     div#personal-greeting.style-scope.ytd-browse
+     div#masthead-ad.style-scope.ytd-browse
+     div#header.style-scope.ytd-browse
+     div#alerts.style-scope.ytd-browse
+     ytd-two-column-browse-results-renderer.style-scope.ytd-browse.grid
+      div#primary.style-scope.ytd-two-column-browse-results-renderer
+       ytd-rich-grid-renderer.style-scope.ytd-two-column-browse-results-renderer
+        div#header.style-scope.ytd-rich-grid-renderer
+         ytd-feed-filter-chip-bar-renderer.style-scope.ytd-rich-grid-renderer
+          div#chips-wrapper.style-scope.ytd-feed-filter-chip-bar-renderer
+           div#chips-content.style-scope.ytd-feed-filter-chip-bar-renderer …
+           div#selected-chip-content.style-scope.ytd-feed-filter-chip-bar-renderer
+        div#big-yoodle.style-scope.ytd-rich-grid-renderer
+        div#masthead-ad.style-scope.ytd-rich-grid-renderer
+        div#contents.style-scope.ytd-rich-grid-renderer
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           ytd-ad-slot-renderer.style-scope.ytd-rich-item-renderer …
+          yt-interaction#interaction.extended.rounded-large.style-scope
+           div.stroke.style-scope.yt-interaction
+           div.fill.style-scope.yt-interaction
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-section-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-section-renderer
+           ytd-rich-shelf-renderer.style-scope.ytd-rich-section-renderer …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           ytd-ad-slot-renderer.style-scope.ytd-rich-item-renderer …
+          yt-interaction#interaction.extended.rounded-large.style-scope
+           div.stroke.style-scope.yt-interaction
+           div.fill.style-scope.yt-interaction
+         ytd-rich-section-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-section-renderer
+           ytd-rich-shelf-renderer.style-scope.ytd-rich-section-renderer …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           ytd-ad-slot-renderer.style-scope.ytd-rich-item-renderer …
+          yt-interaction#interaction.extended.rounded-large.style-scope
+           div.stroke.style-scope.yt-interaction
+           div.fill.style-scope.yt-interaction
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           ytd-ad-slot-renderer.style-scope.ytd-rich-item-renderer …
+          yt-interaction#interaction.extended.rounded-large.style-scope
+           div.stroke.style-scope.yt-interaction
+           div.fill.style-scope.yt-interaction
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-rich-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#content.style-scope.ytd-rich-item-renderer
+           yt-lockup-view-model.ytd-rich-item-renderer.lockup.ytLockupViewModelWrapper …
+         ytd-continuation-item-renderer.style-scope.ytd-rich-grid-renderer
+          div#ghost-cards.style-scope.ytd-continuation-item-renderer
+           ytd-ghost-grid-renderer.style-scope.ytd-continuation-item-renderer …
+          div#ghost-comment-section.style-scope.ytd-continuation-item-renderer
+      div#secondary.style-scope.ytd-two-column-browse-results-renderer
+  ytd-permission-role-bottom-bar-renderer.style-scope.ytd-app
+  ytd-popup-container.style-scope.ytd-app
+  div#video-preview.style-scope.ytd-app
+   ytd-video-preview-loader.ytdVideoPreviewLoaderHost
+  yt-ephemeral-actions.ytEphemeralActionsHost

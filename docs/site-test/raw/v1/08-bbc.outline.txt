@@ -1,0 +1,261 @@
+body
+  div#edr_survey
+  div#__next
+    div.app
+      div.gcnTDO[data-testid="backdrop"]
+      div.cPCHEF
+        a.leXfoz[role="link"][aria-label="Skip to content"] "Skip to content"
+      div.dlkHlu[data-testid="ad-unit"]
+      header#bbc-header.Header-styles__HeaderStyled-sc-36071384-0.lkxsBq
+        div.Header-styles__HeaderContentStyled-sc-36071384-1.cisUBm
+          div.Header-styles__HeaderMenuContainerStyled-sc-36071384-4.kuhblz.hide-when-no-script
+            button.Header-styles__HeaderMenuButtonStyled-sc-36071384-3.hUnMtK[role="button"][aria-label="Open menu"]
+          div.Header-styles__HeaderLogoContainerStyled-sc-36071384-5.hBrumE
+            div.Header-styles__HeaderLogoStyled-sc-36071384-2.ewqyHk
+              div[data-testid="anchor-inner-wrapper"]
+                a.hygVWX[data-testid="internal-link"]
+          div.Header-styles__HeaderButtonsContainerStyled-sc-36071384-6.cpbrKZ
+            div.AccountButtons-styles__AccountButtonsDesktopContainerStyled-sc-32916240-8.fqckTt
+              div[data-testid="anchor-inner-wrapper"]
+                a.hygVWX[data-testid="external-anchor"]
+                  button.gCqUYN.bFiEsi[aria-label="Register"]
+                    span.bLCQBA[data-testid="button-text"] "Register"
+              div[data-testid="anchor-inner-wrapper"]
+                a.hygVWX[data-testid="external-anchor"]
+                  button.gCqUYN.jdLCIq[aria-label="Sign In"]
+                    span.bLCQBA[data-testid="button-text"] "Sign In"
+      nav#main-navigation-container.gUOgcu[data-testid="level1-navigation-container"]
+        section.hZiVmC
+          nav.kidpOc
+            ul.bMdVsj
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Home"
+              li.eEBdls[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.guUEkx[data-testid="mainNavigationLink-active"] "News"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Sport"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Business"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Technology"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Health"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Culture"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Arts"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Travel"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Earth"
+              li.iCkEIX[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Audio"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Video"
+              li.bMXHds[data-testid="mainNavigationItemStyled"]
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf[data-testid="mainNavigationLink"] "Live"
+        nav.dmMDLd[data-testid="level2-navigation-container"]
+          nav.kEdqUO
+            ul.bMaFol
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "US & Canada"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "UK"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Africa"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Asia"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Australia"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Europe"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Latin America"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "Middle East"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "In Pictures"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "BBC InDepth"
+              li.jXpPet
+                div[data-testid="anchor-inner-wrapper"]
+                  a.gkFqwf.hqzioR[data-testid="subNavigationLink"] "BBC Verify"
+      div.bNHlia[data-testid="drawer-background"]
+        div.gxmXUB
+          div.dOCkfL
+            div.kfokpQ[data-testid="search-input-wrapper"]
+              label
+                span.fWJrIe "Site search"
+              input.fiGGev[data-testid="search-input-field"]
+              button.gCqUYN.bFiEsi[aria-label="Search"][data-testid="search-input-search-button"]
+                span.lfCTJq[data-testid="button-icon-wrapper"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div[data-testid="anchor-inner-wrapper"]
+              a.hygVWX[data-testid="internal-link"]
+                button.kOrWbD[data-testid="level0NavButton-/home"]
+                  span.iShgNH[data-testid="level0NavText-/home"] "Home"
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.iQlRRa[data-testid="level0NavButton-/news"]
+                span.iShgNH[data-testid="level0NavText-/news"] "News"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/news"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div[data-testid="anchor-inner-wrapper"]
+              a.hygVWX[data-testid="internal-link"]
+                button.kOrWbD[data-testid="level0NavButton-/sport"]
+                  span.iShgNH[data-testid="level0NavText-/sport"] "Sport"
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/business"]
+                span.iShgNH[data-testid="level0NavText-/business"] "Business"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/business"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/technology"]
+                span.iShgNH[data-testid="level0NavText-/technology"] "Technology"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/technology"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div[data-testid="anchor-inner-wrapper"]
+              a.hygVWX[data-testid="internal-link"]
+                button.kOrWbD[data-testid="level0NavButton-/health"]
+                  span.iShgNH[data-testid="level0NavText-/health"] "Health"
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/culture"]
+                span.iShgNH[data-testid="level0NavText-/culture"] "Culture"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/culture"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/arts"]
+                span.iShgNH[data-testid="level0NavText-/arts"] "Arts"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/arts"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/travel"]
+                span.iShgNH[data-testid="level0NavText-/travel"] "Travel"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/travel"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/future-planet"]
+                span.iShgNH[data-testid="level0NavText-/future-planet"] "Earth"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/future-planet"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/audio"]
+                span.iShgNH[data-testid="level0NavText-/audio"] "Audio"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/audio"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/video"]
+                span.iShgNH[data-testid="level0NavText-/video"] "Video"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/video"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            div
+              button.kOrWbD[data-testid="level0NavButton-/live"]
+                span.iShgNH[data-testid="level0NavText-/live"] "Live"
+                div.jjXIVw[data-testid="menuItem-ChevronIconWrapper-/live"]
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            a.hygVWX
+              button.kOrWbD[data-testid="level0NavButton-https://www.bbc.com/weather"]
+                span[data-testid="level0NavText-https://www.bbc.com/weather"] "Weather"
+          div.iCxKCw[data-testid="navigationPanel-navItem-level0-/"]
+            a.hygVWX
+              button.kOrWbD[data-testid="level0NavButton-https://www.bbc.com/newsletters"]
+                span[data-testid="level0NavText-https://www.bbc.com/newsletters"] "Newsletters"
+      main#bbc-main
+        article.ciTEIc
+          div.dlkHlu[data-testid="ad-unit"]
+            div#dotcom-top.dotcom-ad.active[data-testid="dotcom-top"]
+              div.dotcom-ad-inner
+                div.dotcom-ad-text-wrapper
+                  span.dotcom-ad-text "Advertisement"
+                div#dotcom-slot-top.dotcom-slot
+                  div#google_ads_iframe_/4817/bbccom/news/news_home/index/top_0__container__
+          div.fGaIeT[data-testid="nested-navigation-container"]
+            div.hfbdzq.iALked[data-testid="new-inner-nested-navigation-container"]
+              div.cBWgom
+                h1.hJHbvk[data-testid="news-logo-container"]
+          section.edUGjI[data-testid="ohio-section-outer-5"]
+            div.kMAHme[data-testid="ohio-section-5"]
+              div.foBQLA[data-testid="ohio-grid-5"]
+                div.jeApUG[data-testid="chester-card"]
+                  div[data-testid="anchor-inner-wrapper"]
+                    a.hygVWX[data-testid="internal-link"]
+                      div.gdjbPO[data-testid="chester-article"]
+                        div.dWFLGi
+                          div.hEhfIe
+                            h2.dyeGOh[data-testid="card-headline"] "Ex-media executive admits saying Austral"
+                div.jeApUG[data-testid="chester-card"]
+                  div[data-testid="anchor-inner-wrapper"]
+                    a.hygVWX[data-testid="internal-link"]
+                      div.gdjbPO[data-testid="chester-article"]
+                        div.dWFLGi
+                          div.hEhfIe
+                            h2.dyeGOh[data-testid="card-headline"] "Millions of wives in South Asia unprotec"
+                div.jeApUG[data-testid="chester-card"]
+                  div[data-testid="anchor-inner-wrapper"]
+                    a.hygVWX[data-testid="internal-link"]
+                      div.gdjbPO[data-testid="chester-article"]
+                        div.dWFLGi
+                          div.hEhfIe
+                            h2.dyeGOh[data-testid="card-headline"] "New satellite data shows how fast some A"
+                div.jeApUG[data-testid="chester-card"]
+                  div[data-testid="anchor-inner-wrapper"]
+                    a.hygVWX[data-testid="internal-link"]
+                      div.gdjbPO[data-testid="chester-article"]
+                        div.dWFLGi
+                          div.hEhfIe
+                            h2.dyeGOh[data-testid="card-headline"] "India busts cyberfraud and trafficking n"
+                div.jeApUG[data-testid="chester-card"]
+                  div[data-testid="anchor-inner-wrapper"]
+                    a.hygVWX[data-testid="internal-link"]
+                      div.gdjbPO[data-testid="chester-article"]
+                        div.dWFLGi
+                          div.hEhfIe
+                            h2.dyeGOh[data-testid="card-headline"] "'Poison seller' Kenneth Law apologises i"
+          div.hbDHaI[data-testid="ad-unit"]
+            div#dotcom-mid_1.dotcom-ad.lazy[data-testid="dotcom-mid_1"]
+          section.NFunO[data-testid="illinois-section-outer-5"]
+            div.kMAHme[data-testid="illinois-section-5"]
+              div.cdzHai
+                div.aVCfS
+                  hr.kTQFsZ[data-testid="illinois-line"]
+                div.fbMClN[data-testid="section-title-wrapper"]
+                  div
+                    h2.gfjmJE[data-testid="illinois-title"] "Most watched"
+              ol.dKNQpX[data-testid="illinois-grid-5"]
+                li
+                  div.jeApUG[data-testid="cambridge-card"]
+                    div[data-testid="anchor-inner-wrapper"]
+                      a.hygVWX[data-testid="internal-link"]
+                        div.dHBMQi[data-testid="cambridge-video"]
+                          span.brqMig[data-testid="card-order"] "1"
+                          div.bZwtNv
+                            div.hEhfIe
+                              div.dnSnSp.fZdslY
+                              h2.gMjEVb[data-testid="card-headline"] "Why Britons are having less sex"
+                li
+…truncated

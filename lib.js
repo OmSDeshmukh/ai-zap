@@ -102,7 +102,7 @@ const SYSTEM_PROMPT = [
 const PROVIDER_IDS = ["anthropic", "openai", "gemini", "ollama"];
 const PROVIDER_NAMES = { anthropic: "Claude", openai: "OpenAI", gemini: "Gemini", ollama: "Ollama" };
 const DEFAULT_MODELS = {
-  anthropic: "claude-haiku-5-5", openai: "gpt-5-mini", gemini: "gemini-2.5-flash", ollama: "qwen2.5:7b"
+  anthropic: "claude-haiku-5-5", openai: "gpt-5-mini", gemini: "gemini-3.5-flash-lite", ollama: "qwen2.5:7b"
 };
 const DEFAULT_OLLAMA_URL = "http://localhost:11434";
 const FEEDBACK_URL = "https://github.com/OmSDeshmukh/ai-zap/issues";

@@ -1,0 +1,217 @@
+body
+  div.watch-main-col
+    div ×2
+  ytd-app
+    div#content.style-scope.ytd-app
+      div#masthead-container.style-scope.ytd-app
+        ytd-masthead#masthead.chunked.masthead-finish[role="banner"]
+          div#ticker.style-scope.ytd-masthead
+          div#interstitial.style-scope.ytd-masthead
+          div#background.style-scope.ytd-masthead
+          div#container.style-scope.ytd-masthead
+            div#start.style-scope.ytd-masthead
+              yt-icon-button#guide-button.style-scope.ytd-masthead
+                button#button.style-scope.yt-icon-button[aria-label="Guide"]
+                  yt-icon#guide-icon.style-scope.ytd-masthead
+                    span.yt-icon-shape.style-scope.yt-icon
+                      div
+                yt-interaction#interaction.circular.style-scope.yt-icon-button
+                  div.stroke.style-scope.yt-interaction
+                  div.fill.style-scope.yt-interaction
+              ytd-topbar-logo-renderer#logo.style-scope.ytd-masthead
+                a#logo.yt-simple-endpoint.style-scope.ytd-topbar-logo-renderer
+                  div.style-scope.ytd-topbar-logo-renderer
+                    ytd-logo.style-scope.ytd-topbar-logo-renderer
+                      yt-icon#logo-icon.style-scope.ytd-logo
+                        span.yt-icon-shape.style-scope.yt-icon
+                          div
+                span#country-code.style-scope.ytd-topbar-logo-renderer "IN"
+              div#skip-navigation.style-scope.ytd-masthead
+                ytd-button-renderer.style-scope.ytd-masthead
+                  yt-button-shape
+                    button.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextTonal.ytSpecButtonShapeNextMono[aria-label="Skip navigation"]
+                      div.ytSpecButtonShapeNextButtonTextContent.ytSpecButtonShapeNextElevatedContent
+                        span.ytAttributedStringHost.ytAttributedStringWhiteSpaceNoWrap[role="text"] "Skip navigation"
+                      yt-touch-feedback-shape.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse
+                        div.ytSpecTouchFeedbackShapeStroke
+                        div.ytSpecTouchFeedbackShapeFill
+                      yt-light-shape.contribYtLightShapeHost.contribYtLightShapeStaticRimLightTonal.contribYtLightShapeStaticRimLight
+                        div.contribYtLightShapeStaticWashLight.contribYtLightShapeStaticWashLightTonal
+            div#center.style-scope.ytd-masthead
+              yt-searchbox.ytSearchboxComponentHost.ytSearchboxComponentDesktop.ytd-masthead[role="search"]
+                div.ytSearchboxComponentInputWrapper
+                  div.ytSearchboxComponentInputContainer
+                    div.ytSearchboxComponentInputBox.ytSearchboxComponentInputBoxDark
+                      form.ytSearchboxComponentSearchForm
+                        input.ytSearchboxComponentInput.yt-searchbox-input.title[role="combobox"]
+                    button.ytSearchboxComponentSearchButton.ytSearchboxComponentSearchButtonDark[aria-label="Search"]
+                      span.ytIconWrapperHost
+                        span.yt-icon-shape.ytSpecIconShapeHost
+                          div
+              div#voice-search-button.style-scope.ytd-masthead
+                ytd-button-renderer.style-scope.ytd-masthead
+                  yt-button-shape
+                    button.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextText.ytSpecButtonShapeNextMono[aria-label="Search with your voice"]
+                      div.ytSpecButtonShapeNextIcon.ytSpecButtonShapeNextElevatedContent
+                        span.ytIconWrapperHost
+                          span.yt-icon-shape.ytSpecIconShapeHost
+                            div
+                      yt-touch-feedback-shape.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse
+                        div.ytSpecTouchFeedbackShapeStroke
+                        div.ytSpecTouchFeedbackShapeFill
+            div#end.style-scope.ytd-masthead
+              div#buttons.style-scope.ytd-masthead
+                ytd-topbar-menu-button-renderer.style-scope.ytd-masthead.style-default
+                  div#button.style-scope.ytd-topbar-menu-button-renderer
+                    a.yt-simple-endpoint.style-scope.ytd-topbar-menu-button-renderer
+                      yt-icon-button#button.style-scope.ytd-topbar-menu-button-renderer.style-default
+                        button#button.style-scope.yt-icon-button[aria-label="Settings"]
+                          yt-icon.style-scope.ytd-topbar-menu-button-renderer
+                            span.yt-icon-shape.style-scope.yt-icon
+                              div
+                        yt-interaction#interaction.circular.style-scope.yt-icon-button
+                          div.stroke.style-scope.yt-interaction
+                          div.fill.style-scope.yt-interaction
+                ytd-button-renderer.style-scope.ytd-masthead
+                  yt-button-shape
+                    a.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextOutline.ytSpecButtonShapeNextCallToAction[aria-label="Sign in"]
+                      div.ytSpecButtonShapeNextIcon.ytSpecButtonShapeNextElevatedContent
+                        span.ytIconWrapperHost
+                          span.yt-icon-shape.ytSpecIconShapeHost
+                            div
+                      div.ytSpecButtonShapeNextButtonTextContent.ytSpecButtonShapeNextElevatedContent
+                        span.ytAttributedStringHost.ytAttributedStringWhiteSpaceNoWrap[role="text"] "Sign in"
+                      yt-touch-feedback-shape.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse
+                        div.ytSpecTouchFeedbackShapeStroke
+                        div.ytSpecTouchFeedbackShapeFill
+      tp-yt-app-drawer#guide.style-scope.ytd-app[role="navigation"]
+        div#scrim.style-scope.tp-yt-app-drawer
+        div#contentContainer.style-scope.tp-yt-app-drawer
+          div#guide-wrapper.style-scope.ytd-app
+            div#guide-content.style-scope.ytd-app
+              div#header.style-scope.ytd-app
+                yt-icon-button#guide-button.style-scope.ytd-app[aria-label="Guide"]
+                  button#button.style-scope.yt-icon-button
+                    yt-icon#guide-icon.style-scope.ytd-app
+                      span.yt-icon-shape.style-scope.yt-icon
+                        div
+                  yt-interaction#interaction.circular.style-scope.yt-icon-button
+                    div.stroke.style-scope.yt-interaction
+                    div.fill.style-scope.yt-interaction
+                ytd-topbar-logo-renderer.style-scope.ytd-app
+                  a#logo.yt-simple-endpoint.style-scope.ytd-topbar-logo-renderer
+                    div.style-scope.ytd-topbar-logo-renderer
+                      ytd-logo.style-scope.ytd-topbar-logo-renderer
+                        yt-icon#logo-icon.style-scope.ytd-logo
+                          span.yt-icon-shape.style-scope.yt-icon
+                            div
+                  span#country-code.style-scope.ytd-topbar-logo-renderer "IN"
+              div#guide-inner-content.style-scope.ytd-app
+      ytd-page-manager#page-manager.style-scope.ytd-app
+        ytd-watch-flexy.style-scope.ytd-page-manager.watch-root-element[role="main"]
+          div#microformat.style-scope.ytd-watch-flexy
+          div#full-bleed-container.style-scope.ytd-watch-flexy
+            div#player-full-bleed-container.style-scope.ytd-watch-flexy
+              div.player-container-background.style-scope.ytd-watch-flexy
+                ytd-thumbnail.player-container-background-image.style-scope.ytd-watch-flexy
+                  a#thumbnail.yt-simple-endpoint.inline-block.style-scope
+                    div#mouseover-overlay.style-scope.ytd-thumbnail
+                    div#hover-overlays.style-scope.ytd-thumbnail
+              div#cinematics-full-bleed-container.style-scope.ytd-watch-flexy
+          div#single-column-container.style-scope.ytd-watch-flexy
+          div#columns.style-scope.ytd-watch-flexy
+            div#primary.style-scope.ytd-watch-flexy
+              div#primary-inner.style-scope.ytd-watch-flexy
+                div#player.style-scope.ytd-watch-flexy
+                  div#cinematics-container.style-scope.ytd-watch-flexy
+                    div#cinematics.style-scope.ytd-watch-flexy
+                  div#player-container-outer.style-scope.ytd-watch-flexy
+                    div#player-container-inner.style-scope.ytd-watch-flexy
+                      div.player-container-background.style-scope.ytd-watch-flexy
+                        ytd-thumbnail.player-container-background-image.style-scope.ytd-watch-flexy
+                          a#thumbnail.yt-simple-endpoint.inline-block.style-scope
+                            div#mouseover-overlay.style-scope.ytd-thumbnail
+                            div#hover-overlays.style-scope.ytd-thumbnail
+                      div#player-container.style-scope.ytd-watch-flexy[role="complementary"]
+                        ytd-player#ytd-player.style-scope.ytd-watch-flexy
+                          div#container.style-scope.ytd-player
+                            div#movie_player.ytp-transparent.ytp-exp-bottom-control-flexbox.ytp-modern-caption[aria-label="YouTube Video Player"]
+                              div
+                                video.video-stream
+                              div.ytp-chrome-top
+                              div.ytp-overlays-container
+                                div.ytp-overlay-top-left
+                                  div.ytp-paid-content-overlay
+                                div.ytp-overlay-top-right
+                                  div.ytp-chrome-top-buttons
+                                div.ytp-overlay-bottom-left
+                                div.ytp-overlay-bottom-right
+                                  div.ytp-overlay-inline-container
+                                    div.ytp-player-content.ytp-timely-actions-content
+                                    div.annotation.annotation-type-custom.iv-branding
+                                      button.branding-img-container.ytp-button
+                                        img.branding-img.iv-click-target[aria-label="Channel watermark"]
+                              div#ytp-caption-window-container.ytp-caption-window-container
+                                div#caption-window-_2.caption-window.ytp-caption-window-bottom
+                                  span.captions-text
+                                    span.caption-visual-line
+                                      span.ytp-caption-segment "really really long trunks"
+                              div.ytp-player-content.ytp-iv-player-content
+                              div.ytp-iv-video-content
+                                div.video-annotations
+                                  div.video-custom-annotations
+                              div.ytp-chrome-bottom
+                                div.ytp-progress-bar-container
+                                  div.ytp-heat-map-container
+                                    div.ytp-heat-map-chapter ×3
+                                  div.ytp-progress-bar[role="slider"][aria-label="Seek slider"]
+                                    div.ytp-chapters-container
+                                      div.ytp-chapter-hover-container.ytp-exp-chapter-hover-container
+                                        div.ytp-progress-bar-padding
+                                        div.ytp-progress-list.ytp-progress-bar-start
+                                          div.ytp-play-progress.ytp-swatch-background-color
+                                          div.ytp-progress-linear-live-buffer
+                                          div.ytp-load-progress
+                                          div.ytp-hover-progress
+                                          div.ytp-ad-progress-list
+                                      div.ytp-chapter-hover-container.ytp-exp-chapter-hover-container
+                                        div.ytp-progress-bar-padding
+                                        div.ytp-progress-list
+                                          div.ytp-play-progress.ytp-swatch-background-color
+                                          div.ytp-progress-linear-live-buffer
+                                          div.ytp-load-progress
+                                          div.ytp-hover-progress
+                                          div.ytp-ad-progress-list
+                                      div.ytp-chapter-hover-container.ytp-exp-chapter-hover-container
+                                        div.ytp-progress-bar-padding
+                                        div.ytp-progress-list.ytp-progress-bar-end
+                                          div.ytp-play-progress.ytp-swatch-background-color
+                                          div.ytp-progress-linear-live-buffer
+                                          div.ytp-load-progress
+                                          div.ytp-hover-progress
+                                          div.ytp-ad-progress-list
+                                    div.ytp-timed-markers-container
+                                    div.ytp-scrubber-container
+                                      div.ytp-scrubber-button.ytp-swatch-background-color
+                                        div.ytp-unified-seek-wrapper
+                                          div.ytp-unified-seek-content
+                                  div.ytp-fine-scrubbing-container
+                                    div.ytp-fine-scrubbing
+                                      div.ytp-fine-scrubbing-draggable
+                                        div.ytp-fine-scrubbing-thumbnails[role="slider"][aria-label="Click or scroll the panel for precise seeking."]
+                                      div.ytp-fine-scrubbing-cursor
+                                div.ytp-chrome-controls
+                                  div.ytp-left-controls
+                                    button.ytp-play-button.ytp-button[aria-label="Pause (k)"]
+                                    span.ytp-volume-area
+                                      div.ytp-mute-button
+                                        button.ytp-volume-icon.ytp-button[aria-label="Mute (m)"]
+                                      div.ytp-volume-panel[role="slider"][aria-label="Volume"]
+                                        div.ytp-volume-slider
+                                          div.ytp-volume-slider-handle
+                                    div.ytp-time-display.notranslate
+                                      div.ytp-time-wrapper.ytp-time-wrapper-delhi
+                                        div.ytp-time-contents[role="button"][aria-label="0 Minutes 4 Seconds of 0 Minutes 19 Seconds"]
+                                          span.ytp-time-current "0:04"
+                                          span.ytp-time-separator "/"
+…truncated

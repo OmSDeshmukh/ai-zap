@@ -1,0 +1,218 @@
+body.logged-out.env-production.page-responsive
+ div.logged-out.env-production.page-responsive
+  div#__primerPortalRoot__
+  div.position-relative.header-wrapper.js-header-wrapper
+   a.px-2.tmp-py-4.color-bg-accent-emphasis "Skip to content"
+   span.progress-pjax-loader.Progress.position-fixed
+    span.Progress-item.progress-pjax-loader-bar.left-0
+   react-partial.loaded ×2
+   react-partial.loaded
+    header.HeaderMktg.header-logged-out[role="banner"]
+     h2.visuallyHidden__TIbnmb "Navigation Menu"
+     div.topRow__-dqkhM
+      div.LogoSlot__mHAmXE
+       a[aria-label="Homepage"]
+     nav[aria-label="Global"]
+      ul
+       li
+        button.Button__wfsCbG "Products"
+       li
+        button.Button__wfsCbG "Developers"
+       li
+        button.Button__wfsCbG "Businesses"
+       li
+        button.Button__wfsCbG "Resources"
+       li
+        a "Pricing"
+     div.ctaContainer__XiXTge
+      button.Primer_Brand__Button-module__Button--size-small___zQrEw[aria-label="Search or jump to, type / to search"]
+       span.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text--default___GhPh_.Primer_Brand__Text-module__Text--weight-medium___qJKf_
+  div#start-of-content.show-on-focus
+  div#js-flash-container.flash-container
+  div.application-main
+   main#js-repo-pjax-container
+    div.flash.flash-warn.flash-full "This repository was archived by the owne"
+    react-partial.loaded
+     header.GlobalNav[aria-label="Global navigation menu"]
+      div.loggedOut__--dPuC[data-testid="top-nav-center"]
+       nav.contextRegion__Wb1-GR.prc-Breadcrumbs-BreadcrumbsBase-3Gb-B[aria-label="Breadcrumbs"]
+        ol.prc-Breadcrumbs-BreadcrumbsList-BKjpe
+         li
+          a.prc-Breadcrumbs-Item-jcraJ
+           span "mozilla"
+         li
+          a.prc-Breadcrumbs-Item-jcraJ
+           span "gecko-dev"
+      div.rightWithResponsiveCreateButton__JePGAt[data-testid="top-nav-right"]
+      h2 "Repository navigation"
+      nav.prc-components-UnderlineWrapper-eT-Yj.prc-UnderlineNav-UnderlineWrapper-GWONT[aria-label="Repository"]
+       ul.prc-components-UnderlineItemList-xKlKC[role="list"]
+        li.prc-UnderlineNav-UnderlineNavItem-syRjR
+         a.prc-components-UnderlineItem-7fP-n
+          span "Code"
+        li.prc-UnderlineNav-UnderlineNavItem-syRjR
+         a.prc-components-UnderlineItem-7fP-n
+          span "Pull requests"
+        li.prc-UnderlineNav-UnderlineNavItem-syRjR
+         a.prc-components-UnderlineItem-7fP-n
+          span "Actions"
+        li.prc-UnderlineNav-UnderlineNavItem-syRjR
+         a.prc-components-UnderlineItem-7fP-n
+          span "Security and quality"
+        li.prc-UnderlineNav-UnderlineNavItem-syRjR
+         a.prc-components-UnderlineItem-7fP-n
+          span "Insights"
+    turbo-frame#repo-content-turbo-frame
+     div#repo-content-pjax-container.repository-content
+      react-app.loaded
+       div.prc-PageLayout-PageLayoutRoot--KH-d
+        div.prc-PageLayout-Content-xWL-A
+         div#repos-split-pane-content
+          div.prc-PageLayout-PageLayoutRoot--KH-d.container-xl
+           header.prc-PageLayout-Header-0of-R.tmp-px-3.tmp-px-lg-5
+            div.prc-PageLayout-HeaderContent-gdFfN
+             div.tmp-pt-3.tmp-pb-3.border-bottom
+              div.d-flex.flex-wrap.flex-items-center
+               div#repo-title-component …
+               ul.list-style-none.d-flex.flex-shrink-0[data-testid="repo-header-actions"] …
+           div.prc-PageLayout-Content-xWL-A
+            div.Box__PalQtd.tmp-pl-lg-3.mt-0
+             div.Box_3__YmizrJ
+              button#ref-picker-repos-header-ref-selector.prc-Button-ButtonBase-9n-Xk.overview-ref-selector.width-full[aria-label="master branch"][data-testid="anchor-button"]
+               span.prc-Button-LeadingVisual-UySKu
+               div.RefSelectorOverlayContainer__do_QsK …
+             a.prc-Button-ButtonBase-9n-Xk.Button_1__fgoRfX[aria-label="Go to Branches page"]
+             a.prc-Button-ButtonBase-9n-Xk.Button_1__fgoRfX[aria-label="Go to Tags page"]
+             div.Box_6__yyTyGl
+              div.Box_8__HUWALD
+               span.d-flex.TextInput-wrapper.prc-components-TextInputWrapper-Hpdqi …
+              button.prc-Button-ButtonBase-9n-Xk
+               span.prc-Button-LeadingVisual-UySKu
+               span "Code"
+             div.bgColor-muted.p-1.border
+              h2.sr-only.prc-Heading-Heading-MtWFE[data-testid="screen-reader-heading"] "Latest commit"
+              div[data-testid="latest-commit"]
+               div.CommitAttributionContainer__AilSky …
+               div.d-none.d-sm-flex …
+              div.d-flex.flex-shrink-0.gap-2
+               div.d-none.d-sm-flex.flex-items-center[data-testid="latest-commit-details"] …
+               div.d-flex.gap-2 …
+             h2#folders-and-files.sr-only.prc-Heading-Heading-MtWFE[data-testid="screen-reader-heading"] "Folders and files"
+             div[data-testid="directory-content"]
+              table.OverviewTable__rPbUfl
+               thead.OverviewHeaderRow__Z_ScMh.Box_1__wW_V7a …
+               tbody …
+             div.Box_1__CzsAnb
+              div.Box_2__zaRucd
+               h2 "Repository files navigation"
+               nav.prc-components-UnderlineWrapper-eT-Yj.prc-UnderlineNav-UnderlineWrapper-GWONT[aria-label="Repository files"] …
+               button.prc-Button-ButtonBase-9n-Xk[aria-label="Outline"]
+               div.js-snippet-clipboard-copy-unpositioned.SharedMarkdownContent__JRRdYK …
+           div.prc-PageLayout-PaneWrapper-pHPop.pr-2
+            div.prc-PageLayout-Pane-AyzHK
+             div.HideWhenNarrow__nfGOuR.border-0
+              h2.prc-Heading-Heading-MtWFE
+               span "About"
+              p "SUPERSEDED by . Read-only Git mirror of "
+               a.Link--inTextBlock "https://github.com/mozilla-firefox/firef"
+               a.Link--inTextBlock "https://hg.mozilla.org"
+              span.websiteLink__zpxpsL
+               a.text-bold "firefox-source-docs.mozilla.org/setup/in"
+              h3.sr-only.prc-Heading-Heading-MtWFE
+               span "Resources"
+              div.mt-2
+               a …
+              div.mt-2
+               a …
+              h3.sr-only.prc-Heading-Heading-MtWFE
+               span "Code of conduct"
+              div.mt-2
+               a …
+              h3.sr-only.prc-Heading-Heading-MtWFE
+               span "Security policy"
+              div.mt-2
+               a …
+              div.insightLinks__Vv5-fu
+               div.mt-2 …
+               div.mt-2 …
+              h3.sr-only.prc-Heading-Heading-MtWFE
+               span "Stars"
+              div.mt-2
+               span.socialStat__OaJfGy "stars" …
+              h3.sr-only.prc-Heading-Heading-MtWFE
+               span "Watchers"
+              div.mt-2
+               span.socialStat__OaJfGy "watching" …
+              h3.sr-only.prc-Heading-Heading-MtWFE
+               span "Forks"
+              div.mt-2
+               a …
+              div.mt-2
+               a …
+             h2.prc-Heading-Heading-MtWFE
+              a.headingLink__JrGf-v
+               span "Contributors"
+              span "(6,021)"
+             ul.avatarGrid___nXATx
+              li.avatarGridItem__byZPlF ×14
+               a …
+             div.moreLink__jeEcgs
+              a.text-small
+               span "+ 6,007 contributors"
+             h2.prc-Heading-Heading-MtWFE
+              span "Languages"
+             div.mb-2
+              span.prc-ProgressBar-ProgressBarItem-mDIlB[role="progressbar"][aria-label="JavaScript: 28.4%"]
+              span.prc-ProgressBar-ProgressBarItem-mDIlB[role="progressbar"][aria-label="C++: 28.1%"]
+              span.prc-ProgressBar-ProgressBarItem-mDIlB[role="progressbar"][aria-label="HTML: 22%"]
+              span.prc-ProgressBar-ProgressBarItem-mDIlB[role="progressbar"][aria-label="C: 10.5%"]
+              span.prc-ProgressBar-ProgressBarItem-mDIlB[role="progressbar"][aria-label="Python: 2.9%"]
+              span.prc-ProgressBar-ProgressBarItem-mDIlB[role="progressbar"][aria-label="Kotlin: 2.6%"]
+              span.prc-ProgressBar-ProgressBarItem-mDIlB[role="progressbar"][aria-label="Other: 5.5%"]
+             ul
+              li
+               a …
+              li
+               a …
+              li
+               a …
+              li
+               a …
+              li
+               a …
+              li
+               a …
+              li
+               a …
+       div#find-result-marks-container.scrollMarksContainer__STmjRv
+  footer.footer.f6.color-fg-muted[role="contentinfo"]
+   h2.sr-only "Footer"
+   div.d-flex.flex-justify-center.flex-items-center
+    div.d-flex.flex-items-center.flex-shrink-0
+     a.footer-octicon.mr-2[aria-label="GitHub Homepage"]
+     span "© 2026 GitHub, Inc."
+    nav[aria-label="Footer"]
+     h3#sr-footer-heading.sr-only "Footer navigation"
+     ul.list-style-none.d-flex.flex-justify-center
+      li.mx-2
+       a.Link--secondary.Link "Terms"
+      li.mx-2
+       a.Link--secondary.Link "Privacy"
+      li.mx-2
+       a.Link--secondary.Link "Security"
+      li.mx-2
+       a.Link--secondary.Link "Status"
+      li.mx-2
+       a.Link--secondary.Link "Community"
+      li.mx-2
+       a.Link--secondary.Link "Docs"
+      li.mx-2
+       a.Link--secondary.Link "Contact"
+      li.mx-2
+       cookie-consent-link
+        button.Link--secondary.underline-on-hover.border-0 "Manage cookies"
+      li.mx-2
+       cookie-consent-link
+        button.Link--secondary.underline-on-hover.border-0 "Do not share my personal information"
+ div#js-global-screen-reader-notice.sr-only.mt-n1
+ div#js-global-screen-reader-notice-assertive.sr-only.mt-n1

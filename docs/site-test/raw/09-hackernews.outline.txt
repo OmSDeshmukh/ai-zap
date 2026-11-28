@@ -1,0 +1,406 @@
+body
+ center
+  table#hnmain
+   tbody
+    tr
+     td
+      table
+       tbody
+        tr
+         td
+          a …
+         td
+          span.pagetop "| | | | | |" …
+         td
+          span.pagetop …
+    tr
+    tr#bigbox
+     td
+      table
+       tbody
+        tr#50674218.athing.submission
+         td.title
+          span.rank "1."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50632052.athing.submission
+         td.title
+          span.rank "2."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50672565.athing.submission
+         td.title
+          span.rank "3."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50657346.athing.submission
+         td.title
+          span.rank "4."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50674452.athing.submission
+         td.title
+          span.rank "5."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50643158.athing.submission
+         td.title
+          span.rank "6."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50666724.athing.submission
+         td.title
+          span.rank "7."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50668145.athing.submission
+         td.title
+          span.rank "8."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50669765.athing.submission
+         td.title
+          span.rank "9."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50650253.athing.submission
+         td.title
+          span.rank "10."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50648760.athing.submission
+         td.title
+          span.rank "11."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50644341.athing.submission
+         td.title
+          span.rank "12."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50662313.athing.submission
+         td.title
+          span.rank "13."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50672521.athing.submission
+         td.title
+          span.rank "14."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50642758.athing.submission
+         td.title
+          span.rank "15."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50667726.athing.submission
+         td.title
+          span.rank "16."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50672008.athing.submission
+         td.title
+          span.rank "17."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50631823.athing.submission
+         td.title
+          span.rank "18."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50670757.athing.submission
+         td.title
+          span.rank "19."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50675831.athing.submission
+         td.title
+          span.rank "20."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50657392.athing.submission
+         td.title
+          span.rank "21."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50667371.athing.submission
+         td.title
+          span.rank "22."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50675195.athing.submission
+         td.title
+          span.rank "23."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50654773.athing.submission
+         td.title
+          span.rank "24."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50670855.athing.submission
+         td.title
+          span.rank "25."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50633531.athing.submission
+         td.title
+          span.rank "26."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50669673.athing.submission
+         td.title
+          span.rank "27."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50667989.athing.submission
+         td.title
+          span.rank "28."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50671275.athing.submission
+         td.title
+          span.rank "29."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr#50671651.athing.submission
+         td.title
+          span.rank "30."
+         td.votelinks
+          center …
+         td.title
+          span.titleline …
+        tr
+         td
+         td.subtext
+          span.subline "by |" …
+        tr.spacer
+        tr.morespace
+        tr
+         td
+         td.title
+          a.morelink "More"
+    tr
+     td
+      img
+      table
+       tbody
+        tr
+         td
+      br
+      center
+       span.yclinks "| | | | | | |"
+        a "Guidelines"
+        a "FAQ"
+        a "Lists"
+        a "API"
+        a "Security"
+        a "Legal"
+        a "Apply to YC"
+        a "Contact"
+       br
+       form "Search:"
+        input

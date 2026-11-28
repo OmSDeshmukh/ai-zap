@@ -1,0 +1,222 @@
+body
+ div.watch-main-col
+ ytd-app
+  div#content.style-scope.ytd-app
+   div#masthead-container.style-scope.ytd-app
+    ytd-masthead#masthead.chunked.masthead-finish[role="banner"]
+     div#ticker.style-scope.ytd-masthead
+     div#interstitial.style-scope.ytd-masthead
+     div#background.style-scope.ytd-masthead
+     div#container.style-scope.ytd-masthead
+      div#start.style-scope.ytd-masthead
+       yt-icon-button#guide-button.style-scope.ytd-masthead
+        button#button.style-scope.yt-icon-button[aria-label="Guide"]
+         yt-icon#guide-icon.style-scope.ytd-masthead
+          span.yt-icon-shape.style-scope.yt-icon
+        yt-interaction#interaction.circular.style-scope.yt-icon-button
+         div.stroke.style-scope.yt-interaction
+         div.fill.style-scope.yt-interaction
+       ytd-topbar-logo-renderer#logo.style-scope.ytd-masthead
+        a#logo.yt-simple-endpoint.style-scope.ytd-topbar-logo-renderer
+         div.style-scope.ytd-topbar-logo-renderer
+          ytd-logo.style-scope.ytd-topbar-logo-renderer
+           yt-icon#logo-icon.style-scope.ytd-logo
+            span.yt-icon-shape.style-scope.yt-icon
+        span#country-code.style-scope.ytd-topbar-logo-renderer "IN"
+       div#skip-navigation.style-scope.ytd-masthead
+        ytd-button-renderer.style-scope.ytd-masthead
+         yt-button-shape
+          button.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextTonal.ytSpecButtonShapeNextMono[aria-label="Skip navigation"]
+           div.ytSpecButtonShapeNextButtonTextContent.ytSpecButtonShapeNextElevatedContent
+            span.ytAttributedStringHost.ytAttributedStringWhiteSpaceNoWrap[role="text"] "Skip navigation"
+      div#center.style-scope.ytd-masthead
+       yt-searchbox.ytSearchboxComponentHost.ytSearchboxComponentDesktop.ytd-masthead[role="search"]
+        div.ytSearchboxComponentInputWrapper
+         div.ytSearchboxComponentInputContainer
+          div.ytSearchboxComponentInputBox.ytSearchboxComponentInputBoxDark
+           form.ytSearchboxComponentSearchForm
+            input.ytSearchboxComponentInput.yt-searchbox-input.title[role="combobox"]
+          button.ytSearchboxComponentSearchButton.ytSearchboxComponentSearchButtonDark[aria-label="Search"]
+           span.ytIconWrapperHost
+            span.yt-icon-shape.ytSpecIconShapeHost
+       div#voice-search-button.style-scope.ytd-masthead
+        ytd-button-renderer.style-scope.ytd-masthead
+         yt-button-shape
+          button.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextText.ytSpecButtonShapeNextMono[aria-label="Search with your voice"]
+      div#end.style-scope.ytd-masthead
+       div#buttons.style-scope.ytd-masthead
+        ytd-topbar-menu-button-renderer.style-scope.ytd-masthead.style-default
+         div#button.style-scope.ytd-topbar-menu-button-renderer
+          a.yt-simple-endpoint.style-scope.ytd-topbar-menu-button-renderer
+           yt-icon-button#button.style-scope.ytd-topbar-menu-button-renderer.style-default
+            button#button.style-scope.yt-icon-button[aria-label="Settings"]
+             yt-icon.style-scope.ytd-topbar-menu-button-renderer
+              span.yt-icon-shape.style-scope.yt-icon
+            yt-interaction#interaction.circular.style-scope.yt-icon-button
+             div.stroke.style-scope.yt-interaction
+             div.fill.style-scope.yt-interaction
+        ytd-button-renderer.style-scope.ytd-masthead
+         yt-button-shape
+          a.ytSpecButtonShapeNextHost.ytSpecButtonShapeNextOutline.ytSpecButtonShapeNextCallToAction[aria-label="Sign in"]
+           div.ytSpecButtonShapeNextButtonTextContent.ytSpecButtonShapeNextElevatedContent
+            span.ytAttributedStringHost.ytAttributedStringWhiteSpaceNoWrap[role="text"] "Sign in"
+   ytd-page-manager#page-manager.style-scope.ytd-app
+    ytd-watch-flexy.style-scope.ytd-page-manager.watch-root-element[role="main"]
+     div#microformat.style-scope.ytd-watch-flexy
+     div#full-bleed-container.style-scope.ytd-watch-flexy
+      div#player-full-bleed-container.style-scope.ytd-watch-flexy
+       div.player-container-background.style-scope.ytd-watch-flexy
+        ytd-thumbnail.player-container-background-image.style-scope.ytd-watch-flexy
+       div#cinematics-full-bleed-container.style-scope.ytd-watch-flexy
+     div#single-column-container.style-scope.ytd-watch-flexy
+     div#columns.style-scope.ytd-watch-flexy
+      div#primary.style-scope.ytd-watch-flexy
+       div#primary-inner.style-scope.ytd-watch-flexy
+        div#player.style-scope.ytd-watch-flexy
+         div#cinematics-container.style-scope.ytd-watch-flexy
+          div#cinematics.style-scope.ytd-watch-flexy
+         div#player-container-outer.style-scope.ytd-watch-flexy
+          div#player-container-inner.style-scope.ytd-watch-flexy
+           div.player-container-background.style-scope.ytd-watch-flexy
+            ytd-thumbnail.player-container-background-image.style-scope.ytd-watch-flexy
+           div#player-container.style-scope.ytd-watch-flexy[role="complementary"]
+            ytd-player#ytd-player.style-scope.ytd-watch-flexy
+             div#container.style-scope.ytd-player
+              div#movie_player.ytp-transparent.ytp-exp-bottom-control-flexbox.ytp-modern-caption[aria-label="YouTube Video Player"]
+               video.video-stream
+               div.ytp-chrome-top
+               div.ytp-overlays-container …
+               div.video-ads.ytp-ad-module …
+               div#ytp-caption-window-container.ytp-caption-window-container …
+               div.ytp-ad-persistent-progress-bar-container.ytp-ad-persistent-progress-bar-container--clean-player …
+               div.ytp-chrome-bottom …
+        div#below.style-scope.ytd-watch-flexy
+         div#shopping-timely-shelf.attached-message.style-scope.ytd-watch-flexy
+         div.box.style-scope.ytd-watch-flexy
+          div#alerts.style-scope.ytd-watch-flexy
+          div#messages.style-scope.ytd-watch-flexy
+          div#clarify-box.attached-message.style-scope.ytd-watch-flexy
+          div#limited-state.attached-message.style-scope.ytd-watch-flexy
+          ytd-watch-metadata.watch-active-metadata.style-scope.ytd-watch-flexy
+           div#above-the-fold.style-scope.ytd-watch-metadata
+            div#title-row.style-scope.ytd-watch-metadata
+             div#title.style-scope.ytd-watch-metadata
+              h1.style-scope.ytd-watch-metadata
+               yt-formatted-string.style-scope.ytd-watch-metadata "【マイクラ】オリジナル進捗70個達成するまで終われません！【70万人記念】"
+            div#top-row.style-scope.ytd-watch-metadata
+             div#owner.item.style-scope.ytd-watch-metadata
+              ytd-video-owner-renderer.style-scope.ytd-watch-metadata
+               a.yt-simple-endpoint.style-scope.ytd-video-owner-renderer …
+               div#upload-info.style-scope.ytd-video-owner-renderer …
+               div#sponsor-button.style-scope.ytd-video-owner-renderer …
+               div#analytics-button.style-scope.ytd-video-owner-renderer
+              div#subscribe-button.style-scope.ytd-watch-metadata
+               ytd-subscribe-button-renderer.style-scope.ytd-watch-metadata …
+             div#actions.item.style-scope.ytd-watch-metadata
+              div#actions-inner.style-scope.ytd-watch-metadata
+               div#menu.style-scope.ytd-watch-metadata …
+            div#bottom-row.style-scope.ytd-watch-metadata
+             div#description.item.style-scope.ytd-watch-metadata
+              div#description-inner.style-scope.ytd-watch-metadata
+               ytd-watch-info-text#ytd-watch-info-text.style-scope.ytd-watch-metadata …
+               ytd-text-inline-expander#description-inline-expander.style-scope.ytd-watch-metadata …
+              yt-interaction#description-interaction.rounded-large.style-scope.ytd-watch-metadata
+               div.stroke.style-scope.yt-interaction
+               div.fill.style-scope.yt-interaction
+             div#bottom-actions.style-scope.ytd-watch-metadata
+             div#teaser-carousel.item.style-scope.ytd-watch-metadata
+              yt-video-metadata-carousel-view-model.ytVideoMetadataCarouselViewModelHost[role="button"][aria-label="Live chat"]
+               div.ytVideoMetadataCarouselViewModelTitleSection …
+               div.ytVideoMetadataCarouselViewModelCarouselContainer …
+           ytd-metadata-row-container-renderer.style-scope.ytd-watch-metadata
+            div#always-shown.style-scope.ytd-metadata-row-container-renderer
+            div#collapsible.style-scope.ytd-metadata-row-container-renderer
+          div#expandable-metadata.style-scope.ytd-watch-flexy
+          div#ticket-shelf.style-scope.ytd-watch-flexy
+         div.box.style-scope.ytd-watch-flexy
+      div#secondary.style-scope.ytd-watch-flexy
+       div#secondary-inner.box.style-scope.ytd-watch-flexy
+        div#panels.style-scope.ytd-watch-flexy.panels-transitioning
+        div#chat-container.style-scope.ytd-watch-flexy
+         ytd-live-chat-frame#chat.style-scope.ytd-watch-flexy
+        div#donation-shelf.style-scope.ytd-watch-flexy
+        div#related.style-scope.ytd-watch-flexy
+         div#player-ads.style-scope.ytd-watch-flexy
+         ytd-watch-next-secondary-results-renderer.style-scope.ytd-watch-flexy
+          div#offer-module.style-scope.ytd-watch-next-secondary-results-renderer
+          div#items.style-scope.ytd-watch-next-secondary-results-renderer
+           ytd-item-section-renderer.style-scope.ytd-watch-next-secondary-results-renderer
+            div#header.style-scope.ytd-item-section-renderer
+            div#spinner-container.style-scope.ytd-item-section-renderer
+            div#contents.style-scope.ytd-item-section-renderer
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.content-id-cmGMlzXlbUQ
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.content-id-ZGYi_JjKhfE
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.content-id-TlQNohBQBnU
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.content-id-LZXpJbiNyaM
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             yt-lockup-view-model.ytd-item-section-renderer.lockup.ytLockupViewModelWrapper
+              div.ytLockupViewModelHost.ytLockupViewModelHorizontal.ytLockupViewModelCompact
+               div.ytLockupViewModelMetadata …
+             ytd-continuation-item-renderer.style-scope.ytd-item-section-renderer
+              div#ghost-cards.style-scope.ytd-continuation-item-renderer
+              div#ghost-comment-section.style-scope.ytd-continuation-item-renderer
+            div#continuations.style-scope.ytd-item-section-renderer
+          div#continuations.style-scope.ytd-watch-next-secondary-results-renderer
+     div#survey.style-scope.ytd-watch-flexy
+  ytd-permission-role-bottom-bar-renderer.style-scope.ytd-app
+  ytd-popup-container.style-scope.ytd-app
+  div#video-preview.style-scope.ytd-app
+   ytd-video-preview-loader.ytdVideoPreviewLoaderHost
+  yt-ephemeral-actions.ytEphemeralActionsHost

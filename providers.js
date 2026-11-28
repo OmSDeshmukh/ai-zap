@@ -12,8 +12,16 @@ function parseRules(text) {
 // Sends a request. Returns { ok:true, data } or { ok:false, error }.
 async function httpJson(name, url, init, extra) {
   let res;
-  try { res = await fetch(url, init); }
-  catch (e) { return { ok: false, error: (extra && extra.networkError) || "Could not reach " + name + "." }; }
+  // Give up after a while so the popup never hangs on "Zapping…".
+  const ms = (extra && extra.timeoutMs) || 60000;
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  try { res = await fetch(url, Object.assign({}, init, { signal: ctl.signal })); }
+  catch (e) {
+    if (ctl.signal.aborted) return { ok: false, error: name + " took longer than " + Math.round(ms / 1000) + " s. Try again, or pick a faster model." };
+    return { ok: false, error: (extra && extra.networkError) || "Could not reach " + name + "." };
+  }
+  finally { clearTimeout(timer); }
   if (!res.ok) {
     if (extra && extra.statusError) {
       const custom = extra.statusError(res.status);
@@ -21,6 +29,7 @@ async function httpJson(name, url, init, extra) {
     }
     if (res.status === 401 || res.status === 403) return { ok: false, error: "API key is invalid or lacks access" };
     if (res.status === 429) return { ok: false, error: "Rate limited or out of credit, try again shortly" };
+    if (res.status === 503 || res.status === 529) return { ok: false, error: name + " is busy right now. Try again in a minute, or pick another model." };
     let msg = "";
     try {
       const j = await res.json();
@@ -138,6 +147,7 @@ const PROVIDERS = {
       if (!r.ok) return r;
       const ids = (r.data.models || [])
         .filter((m) => m && typeof m.name === "string" && /gemini/.test(m.name) &&
+          !/(tts|image|robotics|computer-use|transcribe|embedding|banana)/.test(m.name) &&
           Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes("generateContent"))
         .map((m) => m.name.replace(/^models\//, ""));
       return { ok: true, models: ids };
@@ -155,7 +165,7 @@ const PROVIDERS = {
           model, stream: false, format: schema,
           messages: [{ role: "system", content: system }, { role: "user", content: userText }]
         })
-      }, { networkError: OLLAMA_HELP, statusError: (st) => (st === 403 ? OLLAMA_HELP : "") });
+      }, { networkError: OLLAMA_HELP, statusError: (st) => (st === 403 ? OLLAMA_HELP : ""), timeoutMs: 180000 });
       if (!r.ok) return r;
       const text = r.data.message && r.data.message.content;
       if (typeof text !== "string") return { ok: false, error: "The Ollama response had no text." };

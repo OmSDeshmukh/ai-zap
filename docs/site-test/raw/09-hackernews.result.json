@@ -1,0 +1,13 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "ms": 1753,
+  "ok": true,
+  "rules": [
+    {
+      "selector": "table#hnmain tr:has(center > span.yclinks)",
+      "description": "Hide the footer section containing links and search form"
+    }
+  ],
+  "note": ""
+}

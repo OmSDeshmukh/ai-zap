@@ -1,0 +1,250 @@
+body.mediawiki.ltr.sitedir-ltr
+  div#mw-aria-live-region.mw-aria-live-region
+  a.mw-jump-link "Jump to content"
+  div.vector-header-container
+    header.vector-header.mw-header.no-font-mode-scale
+      div.vector-header-start
+        nav.vector-main-menu-landmark[aria-label="Site"]
+          div#vector-main-menu-dropdown.vector-dropdown.vector-main-menu-dropdown.vector-button-flush-left
+            input#vector-main-menu-dropdown-checkbox.vector-dropdown-checkbox[role="button"][aria-label="Main menu"]
+            label#vector-main-menu-dropdown-label.vector-dropdown-label.cdx-button.cdx-button--fake-button
+              span.vector-icon.mw-ui-icon-menu.mw-ui-icon-wikimedia-menu
+              span.vector-dropdown-label-text "Main menu"
+            div.vector-dropdown-content
+              div#vector-main-menu-unpinned-container.vector-unpinned-container
+                div#vector-main-menu.vector-main-menu.vector-pinnable-element
+                  div.vector-pinnable-header.vector-main-menu-pinnable-header.vector-pinnable-header-unpinned
+                    div.vector-pinnable-header-label "Main menu"
+                  div#p-navigation.vector-menu.mw-portlet.mw-portlet-navigation
+                    div.vector-menu-content
+                      ul.vector-menu-content-list
+                        li#n-mainpage-description.mw-list-item
+                          a
+                            span "Main page"
+                        li#n-contents.mw-list-item
+                          a
+                            span "Contents"
+                        li#n-currentevents.mw-list-item
+                          a
+                            span "Current events"
+                        li#n-randompage.mw-list-item
+                          a
+                            span "Random article"
+                        li#n-aboutsite.mw-list-item
+                          a
+                            span "About Wikipedia"
+                        li#n-contactpage.mw-list-item
+                          a
+                            span "Contact us"
+                  div#p-interaction.vector-menu.mw-portlet.mw-portlet-interaction
+                    div.vector-menu-heading "Contribute"
+                    div.vector-menu-content
+                      ul.vector-menu-content-list
+                        li#n-help.mw-list-item
+                          a
+                            span "Help"
+                        li#n-introduction.mw-list-item
+                          a
+                            span "Learn to edit"
+                        li#n-portal.mw-list-item
+                          a
+                            span "Community portal"
+                        li#n-recentchanges.mw-list-item
+                          a
+                            span "Recent changes"
+                        li#n-upload.mw-list-item
+                          a
+                            span "Upload file"
+                        li#n-specialpages.mw-list-item
+                          a
+                            span "Special pages"
+        a.mw-logo
+          span.mw-logo-container.skin-invert
+            img.mw-logo-wordmark
+            img.mw-logo-tagline
+      div.vector-header-end
+        div#p-search.vector-search-box-vue.vector-search-box-collapses.vector-search-box-show-thumbnail[role="search"]
+          a.cdx-button.cdx-button--fake-button.cdx-button--fake-button--enabled
+            span.vector-icon.mw-ui-icon-search.mw-ui-icon-wikimedia-search
+            span "Search"
+        nav.vector-user-links.vector-user-links-wide[aria-label="Personal tools"]
+          div.vector-user-links-main
+            nav.vector-appearance-landmark[aria-label="Appearance"]
+              div#vector-appearance-dropdown.vector-dropdown
+                input#vector-appearance-dropdown-checkbox.vector-dropdown-checkbox[role="button"][aria-label="Appearance"]
+                label#vector-appearance-dropdown-label.vector-dropdown-label.cdx-button.cdx-button--fake-button
+                  span.vector-icon.mw-ui-icon-appearance.mw-ui-icon-wikimedia-appearance
+                  span.vector-dropdown-label-text "Appearance"
+                div.vector-dropdown-content
+                  div#vector-appearance-unpinned-container.vector-unpinned-container
+                    div#vector-appearance.vector-appearance.vector-pinnable-element
+                      div.vector-pinnable-header.vector-appearance-pinnable-header.vector-pinnable-header-unpinned
+                        div.vector-pinnable-header-label "Appearance"
+                      div#skin-client-prefs-vector-feature-custom-font-size.mw-portlet.mw-portlet-skin-client-prefs-vector-feature-custom-font-size.vector-menu
+                        div.vector-menu-heading "Text"
+                        div.vector-menu-content
+                          ul.vector-menu-content-list
+                            li.mw-list-item.mw-list-item-js
+                              div
+                                form
+                                  div.cdx-radio
+                                    input#skin-client-pref-vector-feature-custom-font-size-value-0.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Small"
+                                  div.cdx-radio
+                                    input#skin-client-pref-vector-feature-custom-font-size-value-1.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Standard"
+                                  div.cdx-radio
+                                    input#skin-client-pref-vector-feature-custom-font-size-value-2.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Large"
+                      div#skin-client-prefs-vector-feature-limited-width.mw-portlet.mw-portlet-skin-client-prefs-vector-feature-limited-width.vector-menu
+                        div.vector-menu-heading "Width"
+                        div.vector-menu-content
+                          ul.vector-menu-content-list
+                            li.mw-list-item.mw-list-item-js
+                              div
+                                form
+                                  div.cdx-radio
+                                    input#skin-client-pref-vector-feature-limited-width-value-1.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Standard"
+                                  div.cdx-radio
+                                    input#skin-client-pref-vector-feature-limited-width-value-0.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Wide"
+                      div#skin-client-prefs-skin-theme.mw-portlet.mw-portlet-skin-client-prefs-skin-theme.vector-menu
+                        div.vector-menu-heading "Color"
+                          span
+                            span
+                        div.vector-menu-content
+                          ul.vector-menu-content-list
+                            li.mw-list-item.mw-list-item-js
+                              div
+                                form
+                                  div.cdx-radio
+                                    input#skin-client-pref-skin-theme-value-os.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Automatic"
+                                  div.cdx-radio
+                                    input#skin-client-pref-skin-theme-value-day.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Light"
+                                  div.cdx-radio
+                                    input#skin-client-pref-skin-theme-value-night.cdx-radio__input
+                                    span.cdx-radio__icon
+                                    label.cdx-label.cdx-radio__label
+                                      span.cdx-label__label__text "Dark"
+            div#p-vector-user-menu-overflow.vector-menu.mw-portlet
+              div.vector-menu-content
+                ul.vector-menu-content-list
+                  li#pt-sitesupport-2.mw-list-item.vector-menu-item--collapsible
+                    a
+                      span "Donate"
+                  li#pt-createaccount-2.mw-list-item.vector-menu-item--collapsible
+                    a
+                      span "Create account"
+                  li#pt-login-2.mw-list-item.vector-menu-item--collapsible
+                    a
+                      span "Log in"
+  div.mw-page-container
+    div.mw-page-container-inner
+      div.vector-sitenotice-container
+        div#siteNotice
+          div#centralNotice
+            div.cnotice
+              a.cnotice-full-banner-click.external.text
+                div#cnotice-main
+                  div.cnotice-logo-container
+                    img
+                  div.cnotice-message-container
+                    div.cnotice-message
+                      p "Documenting India's vibrant culinary her"
+                        b "Wiki Loves Food 2026 in India"
+                        br
+              div#cnotice-toggle-box
+                a
+                  div#cnotice-toggle-icon
+      div.vector-column-start
+        div.vector-main-menu-container
+          div#mw-navigation
+      div.mw-content-container
+        main#content.mw-body
+          header.mw-body-header.vector-page-titlebar.no-font-mode-scale
+            nav.vector-toc-landmark[aria-label="Contents"]
+              div#vector-page-titlebar-toc.vector-dropdown.vector-page-titlebar-toc.vector-button-flush-left
+                input#vector-page-titlebar-toc-checkbox.vector-dropdown-checkbox[role="button"][aria-label="Toggle the table of contents"]
+                label#vector-page-titlebar-toc-label.vector-dropdown-label.cdx-button.cdx-button--fake-button
+                  span.vector-icon.mw-ui-icon-listBullet.mw-ui-icon-wikimedia-listBullet
+                  span.vector-dropdown-label-text "Toggle the table of contents"
+                div.vector-dropdown-content
+                  div#vector-page-titlebar-toc-unpinned-container.vector-unpinned-container
+                    div#vector-toc.vector-toc.vector-pinnable-element
+                      div.vector-pinnable-header.vector-toc-pinnable-header.vector-pinnable-header-unpinned
+                        h2.vector-pinnable-header-label "Contents"
+                      ul#mw-panel-toc-list.vector-toc-contents
+                        li#toc-mw-content-text.vector-toc-list-item.vector-toc-level-1.vector-toc-level-1-active
+                          a.vector-toc-link
+                            div.vector-toc-text "(Top)"
+                        li#toc-Function.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+                            div.vector-toc-text
+                              span "Function"
+                          ul#toc-Function-sublist.vector-toc-list
+                        li#toc-History.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+                            div.vector-toc-text
+                              span "History"
+                          ul#toc-History-sublist.vector-toc-list
+                        li#toc-Features.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+                            div.vector-toc-text
+                              span "Features"
+                          ul#toc-Features-sublist.vector-toc-list
+                        li#toc-Browser_market.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+                            div.vector-toc-text
+                              span "Browser market"
+                          button.cdx-button.cdx-button--weight-quiet.cdx-button--icon-only
+                            span.vector-icon.mw-ui-icon-wikimedia-expand
+                            span "Toggle Browser market subsection"
+                          ul#toc-Browser_market-sublist.vector-toc-list
+                            li#toc-Market_share_by_type_of_device.vector-toc-list-item.vector-toc-level-2
+                              a.vector-toc-link
+                                div.vector-toc-text
+                                  span "Market share by type of device"
+                              ul#toc-Market_share_by_type_of_device-sublist.vector-toc-list
+                        li#toc-Security.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+                            div.vector-toc-text
+                              span "Security"
+                          button.cdx-button.cdx-button--weight-quiet.cdx-button--icon-only
+                            span.vector-icon.mw-ui-icon-wikimedia-expand
+                            span "Toggle Security subsection"
+                          ul#toc-Security-sublist.vector-toc-list
+                            li#toc-Privacy.vector-toc-list-item.vector-toc-level-2
+                              a.vector-toc-link
+                                div.vector-toc-text
+                                  span "Privacy"
+                              ul#toc-Privacy-sublist.vector-toc-list
+                        li#toc-See_also.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+                            div.vector-toc-text
+                              span "See also"
+                          ul#toc-See_also-sublist.vector-toc-list
+                        li#toc-References.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+                            div.vector-toc-text
+                              span "References"
+                          ul#toc-References-sublist.vector-toc-list
+                        li#toc-External_links.vector-toc-list-item.vector-toc-level-1.vector-toc-list-item-expanded
+                          a.vector-toc-link
+…truncated
