@@ -1,0 +1,26 @@
+:root { color-scheme: light dark; --bg:#f7f7fa; --fg:#1b1b1f; --muted:#6b6b76; --line:#dcdce2; --accent:#5b3df5; --card:#fff; --warnbg:#fff4e0; --warnline:#e0a030; }
+@media (prefers-color-scheme: dark) { :root { --bg:#16151b; --fg:#ececf1; --muted:#9a9aa6; --line:#33323d; --accent:#8b74ff; --card:#1f1e26; --warnbg:#3a2e14; --warnline:#a67a22; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { margin: 0 0 16px; }
+h2 { margin: 0 0 8px; font-size: 16px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+.card.warning { background: var(--warnbg); border-color: var(--warnline); }
+input[type=password], input[type=text], textarea { width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); font: inherit; margin-bottom: 8px; }
+textarea { font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+button { font: inherit; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+a { color: var(--accent); }
+.row { display: flex; gap: 8px; align-items: center; }
+.check { display: block; margin-bottom: 10px; }
+.status { color: var(--muted); font-size: 13px; margin-left: 8px; }
+label { display: block; font-weight: 600; margin: 8px 0 4px; }
+.providers { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+.pcard { display: flex; gap: 8px; align-items: flex-start; border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin: 0; font-weight: normal; cursor: pointer; }
+.pcard:has(input:checked) { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.hint { color: var(--muted); font-size: 13px; margin: 4px 0 8px; }
+.foot { text-align: center; color: var(--muted); font-size: 13px; }
+.row input[type=text] { margin-bottom: 0; flex: 1; }
+.row { margin-bottom: 8px; flex-wrap: wrap; }

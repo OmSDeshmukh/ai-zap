@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "name": "AI Zap",
+  "version": "1.1.0",
+  "description": "Describe what to hide on a site in plain English. An AI model of your choice (Claude, OpenAI, Gemini or local Ollama) finds the CSS selectors and AI Zap hides them.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ai-zap@local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["websiteContent"] }
+    }
+  },
+  "permissions": ["storage", "activeTab", "tabs", "<all_urls>", "https://api.anthropic.com/*",
+    "https://api.openai.com/*", "https://generativelanguage.googleapis.com/*",
+    "http://localhost/*", "http://127.0.0.1/*"],
+  "icons": { "48": "icons/icon-48.png", "96": "icons/icon-96.png", "128": "icons/icon-128.png" },
+  "background": { "scripts": ["lib.js", "providers.js", "background.js"] },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["lib.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_action": {
+    "default_title": "AI Zap",
+    "default_popup": "popup.html",
+    "default_icon": { "48": "icons/icon-48.png", "96": "icons/icon-96.png" }
+  },
+  "options_ui": { "page": "onboarding.html", "open_in_tab": true }
+}

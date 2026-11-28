@@ -1,0 +1,29 @@
+:root { color-scheme: light dark; --bg:#fff; --fg:#1b1b1f; --muted:#6b6b76; --line:#dcdce2; --accent:#5b3df5; --card:#f4f4f8; --danger:#c62828; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1c1b22; --fg:#ececf1; --muted:#9a9aa6; --line:#33323d; --accent:#8b74ff; --card:#26252e; --danger:#ef6b6b; } }
+* { box-sizing: border-box; }
+body { width: 340px; margin: 0; padding: 12px; background: var(--bg); color: var(--fg); font: 13px/1.4 system-ui, -apple-system, sans-serif; }
+header { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; }
+.host { margin-left: auto; color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 170px; }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+textarea { width: 100%; resize: vertical; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--fg); font: inherit; }
+button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; width: 100%; margin-top: 6px; font-weight: 600; }
+button.danger { color: var(--danger); margin-top: 8px; }
+button:disabled { opacity: .6; cursor: default; }
+a { color: var(--accent); }
+h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 6px; }
+.result { margin-top: 8px; padding: 8px; background: var(--card); border-radius: 6px; }
+.result .err { color: var(--danger); }
+.result ul { margin: 4px 0 0; padding-left: 16px; color: var(--muted); }
+.warn { padding: 8px; background: var(--card); border-radius: 6px; }
+.muted { color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chip { padding: 2px 8px; border-radius: 999px; font-size: 12px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+ul#rules { list-style: none; margin: 0; padding: 0; }
+ul#rules li { display: flex; gap: 6px; align-items: flex-start; padding: 6px 0; border-bottom: 1px solid var(--line); }
+ul#rules .txt { flex: 1; min-width: 0; }
+ul#rules .desc { font-weight: 600; }
+ul#rules .req { color: var(--muted); font-size: 12px; }
+ul#rules .del { padding: 0 6px; color: var(--danger); }
+footer { margin-top: 12px; text-align: right; }
+.via { color: var(--muted); font-size: 11px; margin: -6px 0 8px; }

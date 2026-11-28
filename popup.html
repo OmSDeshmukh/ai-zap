@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AI Zap</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><span class="bolt">&#9889;</span> <strong>AI Zap</strong> <span id="host" class="host"></span></header>
+  <div id="via" class="via"></div>
+
+  <section id="blocked" hidden>
+    <p class="warn">AI Zap is off on this site (sensitive site).</p>
+    <a href="#" id="blockedSettings">Open settings</a>
+  </section>
+
+  <section id="setup" hidden>
+    <p>Finish setup, pick a provider and add a key (or use Ollama) to start.</p>
+    <button id="openSetup">Open setup</button>
+  </section>
+
+  <section id="main" hidden>
+    <label for="request">What should I hide?</label>
+    <textarea id="request" rows="2" placeholder="e.g. hide comments and the trending sidebar"></textarea>
+    <button id="zap" class="primary">Zap</button>
+    <div id="result" class="result" hidden></div>
+
+    <h3>Recent</h3>
+    <div id="recent" class="chips"></div>
+
+    <h3>Hidden on this site</h3>
+    <ul id="rules"></ul>
+    <p id="noRules" class="muted">Nothing hidden yet.</p>
+    <button id="restore" class="danger">Restore all</button>
+  </section>
+
+  <footer><a href="#" id="feedback" target="_blank" rel="noopener noreferrer">Feedback</a> &middot; <a href="#" id="settings">Settings</a></footer>
+  <script src="lib.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
