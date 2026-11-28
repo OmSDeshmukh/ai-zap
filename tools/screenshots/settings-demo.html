@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AI Zap setup</title>
+  <link rel="stylesheet" href="../../onboarding.css">
+</head>
+<body>
+  <main>
+    <h1>&#9889; AI Zap setup</h1>
+
+    <div class="card warning">
+      <h2>What gets sent</h2>
+      <p>When you zap, an outline of the page and your request go <strong>directly from your browser to the AI provider you picked</strong>, using your own key. They never go to the AI Zap developer. With Ollama, nothing leaves your computer. Don't zap pages showing private information. AI Zap is switched off on the sites in the list below. Repeats are free from the cache. See the <a href="#" id="privacyLink">privacy notes</a>.</p>
+    </div>
+
+    <section class="card">
+      <h2>Provider</h2>
+      <div class="providers" id="providerCards">
+        <label class="pcard"><input type="radio" name="provider" value="anthropic"><span><strong>Claude</strong> (Anthropic)</span></label>
+        <label class="pcard"><input type="radio" name="provider" value="openai"><span><strong>OpenAI</strong></span></label>
+        <label class="pcard"><input type="radio" name="provider" value="gemini"><span><strong>Gemini</strong> (Google)</span></label>
+        <label class="pcard"><input type="radio" name="provider" value="ollama"><span><strong>Ollama</strong> (local, free, nothing leaves your computer)</span></label>
+      </div>
+
+      <div id="keyBlock">
+        <label for="apiKey">API key</label>
+        <input type="password" id="apiKey" placeholder="Paste your key" autocomplete="off" spellcheck="false">
+        <div class="row"><span id="keyStatus" class="status"></span><button id="removeKey" hidden>Remove key</button></div>
+      </div>
+      <p><a id="getKey" href="#" target="_blank" rel="noopener noreferrer">Get a key</a></p>
+
+      <div id="urlBlock" hidden>
+        <label for="ollamaUrl">Ollama URL</label>
+        <input type="text" id="ollamaUrl" spellcheck="false">
+        <p class="hint">Start Ollama with <code>OLLAMA_ORIGINS="moz-extension://*" ollama serve</code> so it accepts requests from this extension.</p>
+      </div>
+
+      <label for="model">Model (pick a cheap, fast one)</label>
+      <div class="row">
+        <input type="text" id="model" list="modelList" spellcheck="false" autocomplete="off">
+        <button id="loadModels">Load models</button>
+      </div>
+      <datalist id="modelList"></datalist>
+
+      <div class="row">
+        <button id="saveProvider" class="primary">Save</button>
+        <button id="testProvider">Test</button>
+        <span id="providerStatus" class="status"></span>
+      </div>
+      <p class="hint">Keys are stored only in this browser's extension storage. Keys for the other providers are kept.</p>
+    </section>
+
+    <section class="card">
+      <h2>Blocked sites</h2>
+      <p>One entry per line. A site is blocked if it equals an entry or is a subdomain of it. <code>*.gov</code> matches any host ending in <code>.gov</code>.</p>
+      <textarea id="blocklist" rows="12" spellcheck="false"></textarea>
+      <div class="row">
+        <button id="saveList">Save</button>
+        <button id="resetList">Reset to defaults</button>
+        <span id="listStatus" class="status"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Finish</h2>
+      <label class="check"><input type="checkbox" id="understand"> I understand what gets sent and to whom</label>
+      <button id="finish" class="primary" disabled>Finish setup</button>
+      <span id="finishStatus" class="status"></span>
+    </section>
+
+    <section class="card">
+      <h2>Cache and history</h2>
+      <p id="cacheInfo"></p>
+      <button id="clearCache">Clear cache</button>
+    </section>
+    <footer class="foot">Found a bug or have an idea? <a href="#" id="feedback" target="_blank" rel="noopener noreferrer">Tell us</a></footer>
+  </main>
+  <script src="mock-browser.js"></script><script src="../../lib.js"></script>
+  <script src="../../onboarding.js"></script>
+</body>
+</html>

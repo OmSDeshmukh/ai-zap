@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>AI Zap popup</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; gap: 56px;
+         background: linear-gradient(135deg, #1b1d23, #2a2f3a); font: 16px/1.5 system-ui, -apple-system, sans-serif; color: #e8eaf0; }
+  iframe { width: 364px; height: 540px; border: 0; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.5); background: #fff; }
+  .cap { max-width: 420px; }
+  .cap h1 { font-size: 34px; margin: 0 0 12px; color: #ffd23f; }
+  .cap p { margin: 0 0 10px; color: #c5cad6; }
+</style>
+<div class="cap">
+  <h1>Say what to hide</h1>
+  <p>Type it in plain English and press Zap. Rules are saved per site, and you can switch each one off or delete it.</p>
+  <p>Works with Claude, OpenAI, Gemini or a local Ollama model.</p>
+</div>
+<iframe src="popup-demo.html"></iframe>

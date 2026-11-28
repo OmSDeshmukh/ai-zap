@@ -2,6 +2,8 @@
 
 A Firefox/Zen extension. Type what to hide on the current site in plain English. An AI model you choose turns it into CSS selectors, AI Zap hides those elements and remembers the rules per site.
 
+![Before and after: hiding GitHub's About sidebar](docs/store-screenshots/1-before-after.png)
+
 ## Providers
 
 Pick one in setup: **Claude** (Anthropic), **OpenAI**, **Gemini** (Google), or
